@@ -8,6 +8,22 @@ with `manifest.json`, and takes this file's section of that version as the
 release notes. Add the
 section, headed exactly `## vX.Y.Z` and closed by a line `---`, first.
 
+## v0.10.1
+
+**Date:** 2026-11-30
+**Previous release:** v0.10.0
+
+### Changed
+
+- The container contract (1.6), the scenarios, the fixtures, the schemas and the reference adapters and their pins are unchanged; the published images of this release are built from the same Dockerfiles as those of v0.10.0.
+- `own/go-knx`, the adapter of OT Fabric's own stack, builds against go-knx v0.17.0 (was v0.11.1 in v0.10.0; v0.12.0 to v0.14.0 on `main` since). From the go-knx notes of v0.15.0 to v0.17.0, what reaches the adapter: 95 more datapoint subtypes from the KNX master data (v0.15.0), `discovery.Search` and `discovery.Describe` stop waiting when their context ends (v0.15.0), the bits of bit sets are named (v0.16.0), and the policy 1.7 release (v0.17.0): the server's connect and telegram authorizers and events (not used by the adapter), and application callbacks (the adapter's `OnTelegram` callbacks) run on a goroutine of their own, so a callback that panics or ends its goroutine no longer stops the client's reader. The adapter's commands and documents are unchanged. The `knx-interop-otfabric` image is not part of this release (`own/go-knx/README.md`).
+
+### Documentation
+
+- docs/CAPABILITIES.md: the `otfabric` column is as built from go-knx v0.17.0.
+
+---
+
 ## v0.10.0
 
 **Date:** 2026-11-16
