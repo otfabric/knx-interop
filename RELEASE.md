@@ -8,6 +8,27 @@ with `manifest.json`, and takes this file's section of that version as the
 release notes. Add the
 section, headed exactly `## vX.Y.Z` and closed by a line `---`, first.
 
+## v0.10.2
+
+**Date:** 2026-12-04
+**Previous release:** v0.10.1
+
+### Security
+
+- `own/go-knx`, the adapter of OT Fabric's own stack, builds against go-knx v0.18.0 (was v0.17.0), which closes the published advisory [GHSA-w843-v5vc-fv3r](https://github.com/otfabric/go-knx/security/advisories/GHSA-w843-v5vc-fv3r) (go-knx: connection and telegram decisions run on the KNXnet/IP server's single UDP read loop). The adapter's server sets no connect or telegram authorizer, but its virtual device (the group objects 1/0/1 to 1/0/5) ran there as well; with v0.18.0 it runs on a goroutine per tunnelling connection over UDP, in that connection's order.
+- go-knx v0.17.1 recovers a logger method that panics instead of ending the process; the adapter sets no logger, so this does not reach it.
+
+### Changed
+
+- The container contract (1.6), the scenarios, the fixtures, the schemas and the reference adapters and their pins are unchanged; the published images of this release are built from the same Dockerfiles as those of v0.10.1.
+- From the go-knx notes of v0.17.1 and v0.18.0, what else reaches the adapter's server: the telegrams of different tunnelling connections reach its virtual device not necessarily in the order the server received them, and over UDP a client that sends more than 5 telegrams without waiting for their L_Data.con may get a negative L_Data.con for those beyond them. The deadline of a telegram decision (3 s) and the share per source of the connect decisions apply to the authorizers, which the adapter does not set. No API change reaches the adapter; its commands and documents are unchanged, and its tests pass with the race detector. The `knx-interop-otfabric` image is not part of this release (`own/go-knx/README.md`).
+
+### Documentation
+
+- docs/CAPABILITIES.md: the `otfabric` column is as built from go-knx v0.18.0, and its row in the roles table names that version (it named v0.8.1).
+
+---
+
 ## v0.10.1
 
 **Date:** 2026-11-30
