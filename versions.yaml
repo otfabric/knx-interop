@@ -16,7 +16,7 @@
 # release publishes (release.yml PUBLISHED); the other images contain GPL
 # binaries and are never published (THIRD_PARTY_NOTICES.md).
 
-interop_version: "0.10.1"
+interop_version: "0.10.2"
 contract_version: "1.6"          # docs/CONTAINER_CONTRACT.md
 
 protocol:
