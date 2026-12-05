@@ -8,6 +8,26 @@ with `manifest.json`, and takes this file's section of that version as the
 release notes. Add the
 section, headed exactly `## vX.Y.Z` and closed by a line `---`, first.
 
+## v0.10.3
+
+**Date:** 2026-12-05
+**Previous release:** v0.10.2
+
+### Security
+
+- go-knx v0.19.0 closes the published advisories [GHSA-f8xx-4jw7-5f3f](https://github.com/otfabric/go-knx/security/advisories/GHSA-f8xx-4jw7-5f3f), [GHSA-52h5-hrrw-p7mq](https://github.com/otfabric/go-knx/security/advisories/GHSA-52h5-hrrw-p7mq), [GHSA-mpr2-jrhx-54wh](https://github.com/otfabric/go-knx/security/advisories/GHSA-mpr2-jrhx-54wh) and [GHSA-jmcp-vqf8-fgwg](https://github.com/otfabric/go-knx/security/advisories/GHSA-jmcp-vqf8-fgwg). Of these, [GHSA-52h5-hrrw-p7mq](https://github.com/otfabric/go-knx/security/advisories/GHSA-52h5-hrrw-p7mq) (the KNXnet/IP server runs `Subscribe` taps and device handlers on goroutines that every connection depends on) reaches the adapter: its server's virtual device (the group objects 1/0/1 to 1/0/5) was also served from the server's janitor for the repeated answers of the server's own device; with v0.19.0 the janitor runs no device handlers. The others do not reach it: the adapter sets no logger or metrics ([GHSA-f8xx-4jw7-5f3f](https://github.com/otfabric/go-knx/security/advisories/GHSA-f8xx-4jw7-5f3f)), no event hook ([GHSA-mpr2-jrhx-54wh](https://github.com/otfabric/go-knx/security/advisories/GHSA-mpr2-jrhx-54wh)) and serves no `mgmt.Responder` of its own ([GHSA-jmcp-vqf8-fgwg](https://github.com/otfabric/go-knx/security/advisories/GHSA-jmcp-vqf8-fgwg)).
+
+### Changed
+
+- `own/go-knx`, the adapter of OT Fabric's own stack, builds against go-knx v0.20.0 (was v0.18.0). From the go-knx notes of v0.19.0 and v0.20.0, what reaches the adapter: its `OnTelegram` callbacks (`monitor`, `answer`) run on a goroutine of the client's own, in order, behind a queue of 256 per callback, instead of on the client's reader; both are quick and guard their state with a mutex or a buffered channel. The client's logger, which the adapter does not set, runs on a goroutine of its own. `Close` of the client and of the server waits for the application's code (the callbacks, the server's virtual device) at most one second (v0.19.0) and, called from a callback, returns promptly (v0.20.0); the adapter calls `Close` from no callback. No API change reaches the adapter; its commands and documents are unchanged, and its tests pass with the race detector. The `knx-interop-otfabric` image is not part of this release (`own/go-knx/README.md`).
+- The container contract (1.6), the scenarios, the fixtures, the schemas and the reference adapters and their pins are unchanged; the published images of this release are built from the same Dockerfiles as those of v0.10.2.
+
+### Documentation
+
+- docs/CAPABILITIES.md: the `otfabric` column is as built from go-knx v0.20.0, and its row in the roles table names that version.
+
+---
+
 ## v0.10.2
 
 **Date:** 2026-12-04

@@ -2,4 +2,4 @@ module github.com/otfabric/knx-interop/own/go-knx
 
 go 1.26
 
-require github.com/otfabric/go-knx v0.18.0
+require github.com/otfabric/go-knx v0.20.0
