@@ -8,6 +8,23 @@ with `manifest.json`, and takes this file's section of that version as the
 release notes. Add the
 section, headed exactly `## vX.Y.Z` and closed by a line `---`, first.
 
+## v0.10.4
+
+**Date:** 2026-12-14
+**Previous release:** v0.10.3
+
+### Changed
+
+- `own/go-knx`, the adapter of OT Fabric's own stack, builds against go-knx v0.22.0 (was v0.20.0). From the go-knx notes of v0.21.0 and v0.22.0: v0.21.0 adds `device.Device.Remove`, which the adapter does not use, and moves the KNX master data pin to version 334 with no subtype changes; v0.22.0 gives the metrics of security-relevant facts a queue of their own, and the adapter sets no logger or metrics. No API change reaches the adapter; its `capabilities` document is unchanged apart from the version, its tests pass with the race detector and govulncheck is clean. The `knx-interop-otfabric` image is not part of this release (`own/go-knx/README.md`).
+- The container contract (1.6), the scenarios, the fixtures, the schemas and the reference adapters and their pins are unchanged; the published images of this release are built from the same Dockerfiles as those of v0.10.3.
+- Follows otfabric/engineering policy 1.11 (was 1.9).
+
+### Documentation
+
+- docs/CAPABILITIES.md: the `otfabric` column is as built from go-knx v0.22.0, and its row in the roles table names that version.
+
+---
+
 ## v0.10.3
 
 **Date:** 2026-12-05
