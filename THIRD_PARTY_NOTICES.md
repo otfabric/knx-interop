@@ -6,12 +6,12 @@ software under its own licence, installed from upstream, unmodified:
 
 | Image | Software | Licence | Source |
 |---|---|---|---|
-| knx-interop-calimero-server | calimero-server 3.0-M1 and its dependencies (the official image `calimeroproject/knxserver`) | GPL-2.0-only WITH Classpath-exception-2.0 | <https://github.com/calimero-project/calimero-server>, <https://github.com/calimero-project/calimero-core> |
-| knx-interop-calimero-tools | calimero-tools 3.0-M1 (the official image `calimeroproject/knxtools`) | GPL-2.0-only WITH Classpath-exception-2.0 | <https://github.com/calimero-project/calimero-tools> |
+| knx-interop-calimero-server | calimero-server 3.0-M2 and its dependencies (the official image `calimeroproject/knxserver`) | GPL-2.0-only WITH Classpath-exception-2.0 | <https://github.com/calimero-project/calimero-server>, <https://github.com/calimero-project/calimero-core> |
+| knx-interop-calimero-tools | calimero-tools 3.0-M2 (the official image `calimeroproject/knxtools`) | GPL-2.0-only WITH Classpath-exception-2.0 | <https://github.com/calimero-project/calimero-tools> |
 | knx-interop-knxd | knxd and knxd-tools 0.14.73-1 (Debian trixie packages) | GPL-2.0-only | <https://github.com/knxd/knxd>, Debian source package `knxd` 0.14.73-1 |
 | knx-interop-xknx | xknx 4.1.1 and its Python dependencies, locked with their hashes in `adapters/xknx/requirements.txt` (cryptography, cffi, pycparser, ifaddr, typing-extensions) | MIT (xknx), Apache-2.0 OR BSD-3-Clause (cryptography), MIT-0 (cffi), BSD-3-Clause (pycparser), MIT (ifaddr), PSF-2.0 (typing-extensions) | <https://github.com/XKNX/xknx> |
-| knx-interop-knxultimate | KNXUltimate 6.3.2 and its npm dependencies (package-lock.json) | MIT (KNXUltimate) and the licences of its dependencies | <https://github.com/Supergiovane/KNXUltimate> |
-| knx-interop-cbsigma | cB-Sigma knx v0.2.0 and cB-Sigma knx-sim v0.2.0 (Go modules, linked into the MIT adapter `adapters/cbsigma/`; no other dependencies), the Go standard library | Apache-2.0 (knx, knx-sim; their LICENSE and NOTICE files are in the image under `/licenses`), BSD-3-Clause (Go) | <https://github.com/cB-Sigma/knx>, <https://github.com/cB-Sigma/knx-sim> |
+| knx-interop-knxultimate | KNXUltimate 6.4.4 and its npm dependencies (package-lock.json) | MIT (KNXUltimate) and the licences of its dependencies | <https://github.com/Supergiovane/KNXUltimate> |
+| knx-interop-cbsigma | cB-Sigma knx v0.2.1 and cB-Sigma knx-sim v0.2.1 (Go modules, linked into the MIT adapter `adapters/cbsigma/`; no other dependencies), the Go standard library | Apache-2.0 (knx, knx-sim; their LICENSE and NOTICE files are in the image under `/licenses`), BSD-3-Clause (Go) | <https://github.com/cB-Sigma/knx>, <https://github.com/cB-Sigma/knx-sim> |
 
 Licence texts in the published images, under `/licenses/<component>/`.
 `scripts/smoke.py` checks `knx-interop/` and the stack's own directory in

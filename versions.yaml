@@ -16,7 +16,7 @@
 # release publishes (release.yml PUBLISHED); the other images contain GPL
 # binaries and are never published (THIRD_PARTY_NOTICES.md).
 
-interop_version: "0.10.4"
+interop_version: "0.10.5"
 contract_version: "1.6"          # docs/CONTAINER_CONTRACT.md
 
 protocol:
@@ -24,30 +24,30 @@ protocol:
   transport: "UDP on a user-defined Docker bridge network (multicast 224.0.23.12:3671 inside it)"
 
 base_images:
-  python: "python:3.12-slim-bookworm@sha256:935c3c5b12357a7e10caa9c1e6ca5692344d97cf229832ef584be2cec9fc03df"
-  node: "node:22-bookworm-slim@sha256:5ec23b7c622b00547753bc6ffd78085dd868a68aeb41c8e0a1418f033e13d96d"
-  debian: "debian:trixie-slim@sha256:a72b4433de1cf7d6bae0c4cee74d0547f58601a643b3375f070c51600d63b6b2"   # knxd, cbsigma, own/go-knx
-  golang: "golang:1.27.2-trixie@sha256:e58d6f83b3416618d8bcac2b3dde1b7f7e3c4a77d25e88637f8bbae81536c48d"   # cbsigma, own/go-knx
+  python: "python:3.12-slim-bookworm@sha256:632b142d1919e68b62ff253ce73cec78dc0ea7ae7809f096f50e36311ac3d0b2"
+  node: "node:22-bookworm-slim@sha256:c88745c2d38bc82ba20d2bdfdb18423b1d2b8968dbcfc6dbae140044ed14b31e"
+  debian: "debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979"   # knxd, cbsigma, own/go-knx
+  golang: "golang:1.27.5-trixie@sha256:9e90ede802d84ae4c908cea5ebd9751386bd5c925d94e51c45b38844341e4e50"   # cbsigma, own/go-knx
 
 implementations:
   calimero-server:
     status: implemented
     upstream: "calimero-project/calimero-server"
     repository: "https://github.com/calimero-project/calimero-server"
-    version: "3.0-M1"
-    image: "calimeroproject/knxserver:3.0-M1@sha256:70463ad74c4c976cbc8c062fc219b19059f417562051670deeaa65c5e13f7f9c"
+    version: "3.0-M2"
+    image: "calimeroproject/knxserver:3.0-M2@sha256:5b214e8327bf99a8f22eb7053c96b12f8cfa85ba6cdc8f63b31ad7b935e80368"
     license: "GPL-2.0-only WITH Classpath-exception-2.0"
     published: false
     language: "Java"
     stack: "Calimero (calimero-core)"
     roles: [server]
-    note: "The official multi-arch image (amd64, arm64, armv7). 3.0-M2 (commit 5f162f26) exists as source and on Maven Central but has no image."
+    note: "The official multi-arch image (amd64, arm64, armv7)."
   calimero-tools:
     status: implemented
     upstream: "calimero-project/calimero-tools"
     repository: "https://github.com/calimero-project/calimero-tools"
-    version: "3.0-M1"
-    image: "calimeroproject/knxtools:3.0-M1@sha256:c83aa43c4a61f237104f08952d205cacab17d574040b46d5861b05cba4119966"
+    version: "3.0-M2"
+    image: "calimeroproject/knxtools:3.0-M2@sha256:5accb25df543b2dcdf9e7f75d0ddfce4fe057982540a68d20524893966d42f74"
     license: "GPL-2.0-only WITH Classpath-exception-2.0"
     published: false
     language: "Java"
@@ -79,7 +79,7 @@ implementations:
     upstream: "Supergiovane/KNXUltimate"
     repository: "https://github.com/Supergiovane/KNXUltimate"
     package: "knxultimate"
-    version: "6.3.2"               # commit cf104ba8122e2f42d3db032106808f98a1b6f215
+    version: "6.4.4"               # commit 991d18292c311e5c9fd87a306d508d8534d4d758
     license: "MIT"
     published: true
     language: "TypeScript (Node.js)"
@@ -90,8 +90,8 @@ implementations:
     upstream: "cB-Sigma/knx"
     repository: "https://github.com/cB-Sigma/knx"
     module: "github.com/cB-Sigma/knx"
-    version: "v0.2.0"               # adapters/cbsigma/go.mod is the pin
-    revision: "8221e2fd1bdcefffd06344e0718d51f272fd13eb"
+    version: "v0.2.1"               # adapters/cbsigma/go.mod is the pin
+    revision: "aa261142f8276473ddd889f3180f815ba52fc91a"
     license: "Apache-2.0"
     published: true
     language: "Go"
@@ -104,8 +104,8 @@ implementations:
     upstream: "cB-Sigma/knx-sim"
     repository: "https://github.com/cB-Sigma/knx-sim"
     module: "github.com/cB-Sigma/knx-sim"
-    version: "v0.2.0"               # adapters/cbsigma/go.mod is the pin
-    revision: "c30a0f175db896b36db0eb1fd76be2862b4379d1"
+    version: "v0.2.1"               # adapters/cbsigma/go.mod is the pin
+    revision: "ef3caa3cbf3b2a1ef50c57f01169ff648e98a2a4"
     license: "Apache-2.0"
     published: true                 # in the knx-interop-cbsigma image
     language: "Go"

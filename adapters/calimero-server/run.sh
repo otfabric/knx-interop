@@ -27,15 +27,21 @@ server)
 	group=""
 	[ "$ROUTING" = true ] && group="<routing>224.0.23.12</routing>"
 	secure="" users=""
+	# 3.0-M2 starts its dispatcher thread before it sets the flag that
+	# thread's loop checks (KnxServerGateway.run): a dispatcher that is
+	# scheduled first ends at once, and the server never answers a tunnel
+	#. Both are virtual threads: with one carrier thread
+	# the dispatcher runs only after the flag is set.
+	export JDK_JAVA_OPTIONS="-Djdk.virtualThreadScheduler.parallelism=1"
 	if [ "$SECURE" = 1 ]; then
 		services=devmgmt,tunneling
 		if [ "$ROUTING" = true ]; then
 			services=$services,routing
 			# Secure routing needs the profile's latency tolerance.
 			group='<routing latencyTolerance="1000">224.0.23.12</routing>'
-			# calimero-server 3.0-M1's secure routing service reflects into
+			# calimero-server 3.0-M2's secure routing service reflects into
 			# io.calimero.knxnetip, which the core module does not open.
-			export JDK_JAVA_OPTIONS="--add-opens io.calimero.core/io.calimero.knxnetip=io.calimero.server"
+			export JDK_JAVA_OPTIONS="$JDK_JAVA_OPTIONS --add-opens io.calimero.core/io.calimero.knxnetip=io.calimero.server"
 		fi
 		secure="keyfile=\"/adapter/common/secure/calimero.keyfile\" securedServices=\"$services\""
 		users='<tunnelingUsers><user id="2"><knxAddress type="individual">1.1.10</knxAddress></user><user id="3"><knxAddress type="individual">1.1.11</knxAddress></user></tunnelingUsers>'

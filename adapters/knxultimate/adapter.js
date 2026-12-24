@@ -107,15 +107,16 @@ async function main() {
     case 'connect':
       return finish('pass', { channel: client._channelID ?? null, address: client.physAddr ? client.physAddr.toString() : '' })
     case 'write':
-      client.write(args.group, jsValue(args.dpt, args.value), args.dpt)
-      await new Promise((r) => setTimeout(r, 1000))
+      // Settles with the outcome since 6.4.0: the gateway's L_Data.con, or for
+      // routing the sent frame; rejects when a request stays unacknowledged.
+      await client.write(args.group, jsValue(args.dpt, args.value), args.dpt)
       return finish('pass', {})
     case 'read':
     case 'monitor':
     case 'answer': {
       const telegrams = []
       let answered = 0
-      const done = new Promise((resolve) => {
+      const done = new Promise((resolve, reject) => {
         client.on(KNXClientEvents.indication, (datagram) => {
           const c = datagram.cEMIMessage
           if (!c || !c.dstAddress) return
@@ -125,17 +126,18 @@ async function main() {
           if (args.op === 'read' && g === args.group && t.service === 'response') { telegrams.push(t); resolve() }
           if (args.op === 'answer' && g === args.group && t.service === 'read') {
             const cfg = dptlib.resolve(args.dpt)
-            client.respond(args.group, jsValue(args.dpt, args.value), args.dpt)
-            answered++
-            if (answered >= args.count) setTimeout(resolve, 500)
+            client.respond(args.group, jsValue(args.dpt, args.value), args.dpt).then(() => {
+              answered++
+              if (answered >= args.count) setTimeout(resolve, 500)
+            }, reject)
             void cfg
           }
         })
       })
       const timer = new Promise((resolve) => setTimeout(resolve, args.timeout * 1000))
       if (args.op !== 'read') process.stderr.write('READY\n')
-      if (args.op === 'read') client.read(args.group)
-      await Promise.race([done, timer])
+      const sent = args.op === 'read' ? client.read(args.group).then(() => done) : done
+      await Promise.race([sent, timer])
       if (args.op === 'answer') return finish('pass', { answered })
       if (args.op === 'read') {
         if (!telegrams.length) return finish('fail', {}, `no response within ${args.timeout}s`)

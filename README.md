@@ -60,12 +60,12 @@ evidence). Each result records the implementations and versions.
 
 | Adapter | Implementation | Version | Roles |
 |---|---|---|---|
-| `calimero-server` | Calimero KNXnet/IP server, emulated subnet | 3.0-M1 (official image, pinned by digest) | server |
-| `calimero-tools` | Calimero tools | 3.0-M1 (official image, pinned by digest) | client |
+| `calimero-server` | Calimero KNXnet/IP server, emulated subnet | 3.0-M2 (official image, pinned by digest) | server |
+| `calimero-tools` | Calimero tools | 3.0-M2 (official image, pinned by digest) | client |
 | `knxd` | knxd and knxtool, dummy bus | 0.14.73-1 (Debian trixie) | server, client |
 | `xknx` | xknx | 4.1.1 | client |
-| `knxultimate` | KNXUltimate | 6.3.2 | client |
-| `cbsigma` | cB-Sigma knx, and knx-sim for the sim suite | v0.2.0, v0.2.0 | client (the simulator is no contract server) |
+| `knxultimate` | KNXUltimate | 6.4.4 | client |
+| `cbsigma` | cB-Sigma knx, and knx-sim for the sim suite | v0.2.1, v0.2.1 | client (the simulator is no contract server) |
 | `probe` | hand-built datagrams (Python standard library) | 1.0 | negative tests |
 
 How each was chosen, and the rejected candidates (openHAB embeds Calimero):
@@ -148,12 +148,13 @@ move by a reviewed change.
 - Calimero tools send Data Secure group telegrams only through a surrogate
   device; none of the third-party stacks acts as one, so that scenario
   needs a system under test that does (see the known differences).
-- calimero-server 3.0-M2 has no image; 3.0-M1 is used.
+- calimero-server 3.0-M2 sometimes starts without its dispatcher thread and
+  then answers no tunnel; its adapter runs it with one virtual thread carrier
+  (docs/INTEROPERABILITY.md).
 - cB-Sigma knx-sim is no contract server: it keeps the writes of a tunnel to
   itself (other tunnels do not see them) and its friendly name is fixed, so
-  it takes part in the sim suite only. It runs fresh for every scenario: it
-  numbers its tunnels by channel from 1.1.241 and never reuses a channel
-  number (docs/INTEROPERABILITY.md).
+  it takes part in the sim suite only. It runs fresh for every scenario, so
+  no scenario sees another's tunnels.
 - Remote device management: knxd and KNXUltimate take no part (their
   adapters do not drive it); xknx manages devices only in transport
   connections and without tool keys; Calimero server's emulated device has
