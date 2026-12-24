@@ -76,23 +76,23 @@ class CheckVersions(unittest.TestCase):
         self.fails("not pinned with == and --hash=sha256: ifaddr>=")
 
     def test_a_knxultimate_version_only_in_versions_yaml_fails(self):
-        self.edit("versions.yaml", '"6.3.2"', '"6.3.3"')
-        self.fails("knxultimate: package-lock.json does not install versions.yaml's 6.3.3",
-                   "knxultimate: package.json does not pin versions.yaml's 6.3.3")
+        self.edit("versions.yaml", '"6.4.4"', '"6.4.5"')
+        self.fails("knxultimate: package-lock.json does not install versions.yaml's 6.4.5",
+                   "knxultimate: package.json does not pin versions.yaml's 6.4.5")
 
     def test_a_knxd_version_only_in_versions_yaml_fails(self):
         self.edit("versions.yaml", '"0.14.73-1"', '"0.14.75-1"')
         self.fails("knxd: the Dockerfile's KNXD_VERSION is not versions.yaml's 0.14.75-1")
 
     def test_a_calimero_tools_digest_only_in_versions_yaml_fails(self):
-        self.edit("versions.yaml", "c83aa43c4a61f237104f08952d205cacab17d574040b46d5861b05cba4119966",
+        self.edit("versions.yaml", "5accb25df543b2dcdf9e7f75d0ddfce4fe057982540a68d20524893966d42f74",
                   "0" * 64)
         self.fails("calimero-tools: the Dockerfile's FROM is not versions.yaml's image")
 
     def test_a_calimero_server_version_only_in_versions_yaml_fails(self):
-        self.edit("versions.yaml", r'^(  calimero-server:\n(?:    .*\n)*?    version: )"3\.0-M1"', r'\1"3.0-M2"', regex=True)
-        self.fails("calimero-server: versions.yaml's image calimeroproject/knxserver:3.0-M1@",
-                   "calimero-server: the Dockerfile's /adapter/VERSION is not 3.0-M2")
+        self.edit("versions.yaml", r'^(  calimero-server:\n(?:    .*\n)*?    version: )"3\.0-M2"', r'\1"3.0-M3"', regex=True)
+        self.fails("calimero-server: versions.yaml's image calimeroproject/knxserver:3.0-M2@",
+                   "calimero-server: the Dockerfile's /adapter/VERSION is not 3.0-M3")
 
     def test_published_must_be_what_the_release_publishes(self):
         self.edit("versions.yaml", r"^(  xknx:\n(?:    .*\n)*?    published: )true", r"\1false", regex=True)

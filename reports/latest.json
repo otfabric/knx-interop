@@ -1,5 +1,5 @@
 {
-  "finishedAt": "2026-11-07T13:09:18.914399+00:00",
+  "finishedAt": "2026-12-24T12:49:32.075988+00:00",
   "host": {
     "machine": "arm64",
     "platform": "darwin"
@@ -10,21 +10,21 @@
       "roles": [
         "server"
       ],
-      "version": "3.0-M1"
+      "version": "3.0-M2"
     },
     "calimero-tools": {
       "implementation": "calimero",
       "roles": [
         "client"
       ],
-      "version": "3.0-M1"
+      "version": "3.0-M2"
     },
     "cbsigma": {
       "implementation": "cbsigma",
       "roles": [
         "client"
       ],
-      "version": "v0.2.0"
+      "version": "v0.2.1"
     },
     "knxd": {
       "implementation": "knxd",
@@ -39,7 +39,7 @@
       "roles": [
         "client"
       ],
-      "version": "6.3.2"
+      "version": "6.4.4"
     },
     "probe": {
       "implementation": "probe",
@@ -62,10 +62,10 @@
       "clientVersion": "4.1.1",
       "data": {
         "address": "1.1.0",
-        "endpoint": "172.18.0.2:3671",
+        "endpoint": "172.21.0.2:3671",
         "name": "knx-interop"
       },
-      "durationMs": 3400,
+      "durationMs": 3573,
       "id": "tunnel.discover-multicast-search",
       "peer": "knxd",
       "peerVersion": "0.14.73",
@@ -83,7 +83,7 @@
           "Tunnelling": 1
         }
       },
-      "durationMs": 342,
+      "durationMs": 632,
       "id": "tunnel.describe",
       "peer": "knxd",
       "peerVersion": "0.14.73",
@@ -98,7 +98,7 @@
         "address": "1.1.10",
         "channel": 1
       },
-      "durationMs": 358,
+      "durationMs": 599,
       "id": "tunnel.connect-and-disconnect",
       "peer": "knxd",
       "peerVersion": "0.14.73",
@@ -117,7 +117,7 @@
           "source": "1.1.12"
         }
       },
-      "durationMs": 1361,
+      "durationMs": 1778,
       "id": "tunnel.group-write-dpt-1-001",
       "observer": "calimero-tools",
       "peer": "knxd",
@@ -134,7 +134,7 @@
         "source": "1.3.250",
         "value": 21.5
       },
-      "durationMs": 3995,
+      "durationMs": 4171,
       "id": "tunnel.group-read-response-dpt-9-001",
       "observer": "knxultimate",
       "peer": "knxd",
@@ -154,7 +154,7 @@
           "source": "1.1.16"
         }
       },
-      "durationMs": 1297,
+      "durationMs": 2251,
       "id": "dpt.dpt-1-001-on",
       "observer": "calimero-tools",
       "peer": "knxd",
@@ -174,7 +174,7 @@
           "source": "1.1.10"
         }
       },
-      "durationMs": 1361,
+      "durationMs": 2107,
       "id": "dpt.dpt-1-001-off",
       "observer": "calimero-tools",
       "peer": "knxd",
@@ -194,7 +194,7 @@
           "source": "1.1.12"
         }
       },
-      "durationMs": 1353,
+      "durationMs": 2075,
       "id": "dpt.dpt-5-001-100",
       "observer": "calimero-tools",
       "peer": "knxd",
@@ -214,7 +214,7 @@
           "source": "1.1.14"
         }
       },
-      "durationMs": 1362,
+      "durationMs": 2392,
       "id": "dpt.dpt-5-010-200",
       "observer": "calimero-tools",
       "peer": "knxd",
@@ -234,7 +234,7 @@
           "source": "1.1.16"
         }
       },
-      "durationMs": 1359,
+      "durationMs": 2202,
       "id": "dpt.dpt-7-001-4660",
       "observer": "calimero-tools",
       "peer": "knxd",
@@ -254,7 +254,7 @@
           "source": "1.1.10"
         }
       },
-      "durationMs": 1367,
+      "durationMs": 2073,
       "id": "dpt.dpt-9-001-21-5",
       "observer": "calimero-tools",
       "peer": "knxd",
@@ -274,7 +274,7 @@
           "source": "1.1.12"
         }
       },
-      "durationMs": 1363,
+      "durationMs": 2084,
       "id": "dpt.dpt-9-001-30",
       "observer": "calimero-tools",
       "peer": "knxd",
@@ -294,7 +294,7 @@
           "source": "1.1.14"
         }
       },
-      "durationMs": 1303,
+      "durationMs": 2095,
       "id": "dpt.dpt-9-004-1200",
       "observer": "calimero-tools",
       "peer": "knxd",
@@ -314,7 +314,7 @@
           "source": "1.1.16"
         }
       },
-      "durationMs": 1283,
+      "durationMs": 2051,
       "id": "dpt.dpt-12-001-305419896",
       "observer": "calimero-tools",
       "peer": "knxd",
@@ -334,7 +334,7 @@
           "source": "1.1.10"
         }
       },
-      "durationMs": 1353,
+      "durationMs": 1873,
       "id": "dpt.dpt-13-001-2",
       "observer": "calimero-tools",
       "peer": "knxd",
@@ -354,7 +354,7 @@
           "source": "1.1.12"
         }
       },
-      "durationMs": 1294,
+      "durationMs": 1717,
       "id": "dpt.dpt-14-056-1234-5",
       "observer": "calimero-tools",
       "peer": "knxd",
@@ -374,7 +374,7 @@
           "source": "1.1.14"
         }
       },
-      "durationMs": 1367,
+      "durationMs": 1745,
       "id": "dpt.dpt-16-000-knx-interop",
       "observer": "calimero-tools",
       "peer": "knxd",
@@ -394,7 +394,7 @@
           "source": "1.1.16"
         }
       },
-      "durationMs": 1361,
+      "durationMs": 1985,
       "id": "v2.group-write-over-tcp-dpt-1-001",
       "observer": "calimero-tools",
       "peer": "knxd",
@@ -411,7 +411,7 @@
         "source": "1.3.250",
         "value": 21.5
       },
-      "durationMs": 3705,
+      "durationMs": 4226,
       "id": "v2.group-read-over-tcp-dpt-9-001",
       "observer": "knxultimate",
       "peer": "knxd",
@@ -446,13 +446,13 @@
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "address": "1.1.0",
-        "endpoint": "172.18.0.2:3671",
+        "endpoint": "172.21.0.2:3671",
         "name": "knx-interop"
       },
-      "durationMs": 3335,
+      "durationMs": 3580,
       "id": "tunnel.discover-multicast-search",
       "peer": "knxd",
       "peerVersion": "0.14.73",
@@ -462,13 +462,13 @@
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "address": "1.1.0",
         "name": "knx-interop",
         "services": {}
       },
-      "durationMs": 5313,
+      "durationMs": 5587,
       "id": "tunnel.describe",
       "peer": "knxd",
       "peerVersion": "0.14.73",
@@ -478,12 +478,12 @@
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "address": "1.3.250",
         "channel": 1
       },
-      "durationMs": 2626,
+      "durationMs": 2865,
       "id": "tunnel.connect-and-disconnect",
       "peer": "knxd",
       "peerVersion": "0.14.73",
@@ -493,7 +493,7 @@
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "01",
@@ -502,7 +502,7 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 4243,
+      "durationMs": 3642,
       "id": "tunnel.group-write-dpt-1-001",
       "observer": "xknx",
       "peer": "knxd",
@@ -513,13 +513,13 @@
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "data": "0C33",
         "source": "1.1.13",
         "value": 21.5
       },
-      "durationMs": 3281,
+      "durationMs": 3705,
       "id": "tunnel.group-read-response-dpt-9-001",
       "observer": "xknx",
       "peer": "knxd",
@@ -530,7 +530,7 @@
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "01",
@@ -539,7 +539,7 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 4221,
+      "durationMs": 3772,
       "id": "dpt.dpt-1-001-on",
       "observer": "xknx",
       "peer": "knxd",
@@ -550,7 +550,7 @@
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "00",
@@ -559,7 +559,7 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 4233,
+      "durationMs": 3684,
       "id": "dpt.dpt-1-001-off",
       "observer": "xknx",
       "peer": "knxd",
@@ -570,7 +570,7 @@
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "FF",
@@ -579,7 +579,7 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 4203,
+      "durationMs": 3771,
       "id": "dpt.dpt-5-001-100",
       "observer": "xknx",
       "peer": "knxd",
@@ -590,7 +590,7 @@
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "C8",
@@ -599,7 +599,7 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 4235,
+      "durationMs": 3841,
       "id": "dpt.dpt-5-010-200",
       "observer": "xknx",
       "peer": "knxd",
@@ -610,7 +610,7 @@
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "1234",
@@ -619,7 +619,7 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 4233,
+      "durationMs": 3764,
       "id": "dpt.dpt-7-001-4660",
       "observer": "xknx",
       "peer": "knxd",
@@ -630,7 +630,7 @@
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "0C33",
@@ -639,7 +639,7 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 4224,
+      "durationMs": 3788,
       "id": "dpt.dpt-9-001-21-5",
       "observer": "xknx",
       "peer": "knxd",
@@ -650,7 +650,7 @@
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "8A24",
@@ -659,7 +659,7 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 4267,
+      "durationMs": 3862,
       "id": "dpt.dpt-9-001-30",
       "observer": "xknx",
       "peer": "knxd",
@@ -670,7 +670,7 @@
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "3753",
@@ -679,7 +679,7 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 4262,
+      "durationMs": 3681,
       "id": "dpt.dpt-9-004-1200",
       "observer": "xknx",
       "peer": "knxd",
@@ -690,7 +690,7 @@
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "12345678",
@@ -699,7 +699,7 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 4248,
+      "durationMs": 3648,
       "id": "dpt.dpt-12-001-305419896",
       "observer": "xknx",
       "peer": "knxd",
@@ -710,7 +710,7 @@
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "FFFFFFFE",
@@ -719,7 +719,7 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 4248,
+      "durationMs": 3756,
       "id": "dpt.dpt-13-001-2",
       "observer": "xknx",
       "peer": "knxd",
@@ -730,7 +730,7 @@
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "449A5000",
@@ -739,7 +739,7 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 4242,
+      "durationMs": 3635,
       "id": "dpt.dpt-14-056-1234-5",
       "observer": "xknx",
       "peer": "knxd",
@@ -750,7 +750,7 @@
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "4B4E5820696E7465726F70000000",
@@ -759,7 +759,7 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 4239,
+      "durationMs": 3783,
       "id": "dpt.dpt-16-000-knx-interop",
       "observer": "xknx",
       "peer": "knxd",
@@ -770,7 +770,7 @@
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "01",
@@ -779,7 +779,7 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 2203,
+      "durationMs": 1891,
       "id": "v2.group-write-over-tcp-dpt-1-001",
       "observer": "xknx",
       "peer": "knxd",
@@ -790,13 +790,13 @@
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "data": "0C33",
         "source": "1.1.17",
         "value": 21.5
       },
-      "durationMs": 1284,
+      "durationMs": 2094,
       "id": "v2.group-read-over-tcp-dpt-9-001",
       "observer": "xknx",
       "peer": "knxd",
@@ -807,7 +807,7 @@
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "durationMs": 0,
       "error": "no device management on the client",
       "id": "v2.device-management-device-serial-number-m-propread",
@@ -819,7 +819,7 @@
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "durationMs": 0,
       "error": "no busmonitor on the client",
       "id": "v2.busmonitor-sees-a-write-l-busmon-ind-tp1-frame",
@@ -830,400 +830,6 @@
       "suite": "v2"
     },
     {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "address": "1.1.0",
-        "endpoint": "172.18.0.2:3671",
-        "name": "knx-interop"
-      },
-      "durationMs": 3414,
-      "id": "tunnel.discover-multicast-search",
-      "peer": "knxd",
-      "peerVersion": "0.14.73",
-      "scenario": "discover (multicast search)",
-      "status": "pass",
-      "suite": "tunnel"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "address": "1.1.0",
-        "name": "knx-interop",
-        "services": {
-          "Core": 1,
-          "DeviceManagement": 1,
-          "Tunnelling": 1
-        }
-      },
-      "durationMs": 371,
-      "id": "tunnel.describe",
-      "peer": "knxd",
-      "peerVersion": "0.14.73",
-      "scenario": "describe",
-      "status": "pass",
-      "suite": "tunnel"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "address": "1.1.10",
-        "channel": 1
-      },
-      "durationMs": 418,
-      "id": "tunnel.connect-and-disconnect",
-      "peer": "knxd",
-      "peerVersion": "0.14.73",
-      "scenario": "connect and disconnect",
-      "status": "pass",
-      "suite": "tunnel"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "01",
-          "group": "1/0/1",
-          "service": "write",
-          "source": "1.1.12"
-        }
-      },
-      "durationMs": 1109,
-      "id": "tunnel.group-write-dpt-1-001",
-      "observer": "xknx",
-      "peer": "knxd",
-      "peerVersion": "0.14.73",
-      "scenario": "group write (DPT 1.001)",
-      "status": "pass",
-      "suite": "tunnel"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "text": "21.5 \u00b0C",
-        "value": 21.5
-      },
-      "durationMs": 1367,
-      "id": "tunnel.group-read-response-dpt-9-001",
-      "observer": "xknx",
-      "peer": "knxd",
-      "peerVersion": "0.14.73",
-      "scenario": "group read/response (DPT 9.001)",
-      "status": "pass",
-      "suite": "tunnel"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "01",
-          "group": "1/1/1",
-          "service": "write",
-          "source": "1.1.16"
-        }
-      },
-      "durationMs": 1087,
-      "id": "dpt.dpt-1-001-on",
-      "observer": "xknx",
-      "peer": "knxd",
-      "peerVersion": "0.14.73",
-      "scenario": "DPT 1.001 on",
-      "status": "pass",
-      "suite": "dpt"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "00",
-          "group": "1/1/1",
-          "service": "write",
-          "source": "1.1.10"
-        }
-      },
-      "durationMs": 1099,
-      "id": "dpt.dpt-1-001-off",
-      "observer": "xknx",
-      "peer": "knxd",
-      "peerVersion": "0.14.73",
-      "scenario": "DPT 1.001 off",
-      "status": "pass",
-      "suite": "dpt"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "FF",
-          "group": "1/1/2",
-          "service": "write",
-          "source": "1.1.12"
-        }
-      },
-      "durationMs": 1047,
-      "id": "dpt.dpt-5-001-100",
-      "observer": "xknx",
-      "peer": "knxd",
-      "peerVersion": "0.14.73",
-      "scenario": "DPT 5.001 100",
-      "status": "pass",
-      "suite": "dpt"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "C8",
-          "group": "1/1/3",
-          "service": "write",
-          "source": "1.1.14"
-        }
-      },
-      "durationMs": 1089,
-      "id": "dpt.dpt-5-010-200",
-      "observer": "xknx",
-      "peer": "knxd",
-      "peerVersion": "0.14.73",
-      "scenario": "DPT 5.010 200",
-      "status": "pass",
-      "suite": "dpt"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "1234",
-          "group": "1/1/4",
-          "service": "write",
-          "source": "1.1.16"
-        }
-      },
-      "durationMs": 1100,
-      "id": "dpt.dpt-7-001-4660",
-      "observer": "xknx",
-      "peer": "knxd",
-      "peerVersion": "0.14.73",
-      "scenario": "DPT 7.001 4660",
-      "status": "pass",
-      "suite": "dpt"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "0C33",
-          "group": "1/1/5",
-          "service": "write",
-          "source": "1.1.10"
-        }
-      },
-      "durationMs": 1117,
-      "id": "dpt.dpt-9-001-21-5",
-      "observer": "xknx",
-      "peer": "knxd",
-      "peerVersion": "0.14.73",
-      "scenario": "DPT 9.001 21.5",
-      "status": "pass",
-      "suite": "dpt"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "8A24",
-          "group": "1/1/5",
-          "service": "write",
-          "source": "1.1.12"
-        }
-      },
-      "durationMs": 1082,
-      "id": "dpt.dpt-9-001-30",
-      "observer": "xknx",
-      "peer": "knxd",
-      "peerVersion": "0.14.73",
-      "scenario": "DPT 9.001 -30",
-      "status": "pass",
-      "suite": "dpt"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "3753",
-          "group": "1/1/6",
-          "service": "write",
-          "source": "1.1.14"
-        }
-      },
-      "durationMs": 1077,
-      "id": "dpt.dpt-9-004-1200",
-      "observer": "xknx",
-      "peer": "knxd",
-      "peerVersion": "0.14.73",
-      "scenario": "DPT 9.004 1200",
-      "status": "pass",
-      "suite": "dpt"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "12345678",
-          "group": "1/1/7",
-          "service": "write",
-          "source": "1.1.16"
-        }
-      },
-      "durationMs": 1100,
-      "id": "dpt.dpt-12-001-305419896",
-      "observer": "xknx",
-      "peer": "knxd",
-      "peerVersion": "0.14.73",
-      "scenario": "DPT 12.001 305419896",
-      "status": "pass",
-      "suite": "dpt"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "FFFFFFFE",
-          "group": "1/1/8",
-          "service": "write",
-          "source": "1.1.10"
-        }
-      },
-      "durationMs": 1085,
-      "id": "dpt.dpt-13-001-2",
-      "observer": "xknx",
-      "peer": "knxd",
-      "peerVersion": "0.14.73",
-      "scenario": "DPT 13.001 -2",
-      "status": "pass",
-      "suite": "dpt"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "449A5000",
-          "group": "1/1/9",
-          "service": "write",
-          "source": "1.1.12"
-        }
-      },
-      "durationMs": 1092,
-      "id": "dpt.dpt-14-056-1234-5",
-      "observer": "xknx",
-      "peer": "knxd",
-      "peerVersion": "0.14.73",
-      "scenario": "DPT 14.056 1234.5",
-      "status": "pass",
-      "suite": "dpt"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "4B4E5820696E7465726F70000000",
-          "group": "1/1/10",
-          "service": "write",
-          "source": "1.1.14"
-        }
-      },
-      "durationMs": 1095,
-      "id": "dpt.dpt-16-000-knx-interop",
-      "observer": "xknx",
-      "peer": "knxd",
-      "peerVersion": "0.14.73",
-      "scenario": "DPT 16.000 KNX interop",
-      "status": "pass",
-      "suite": "dpt"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "01",
-          "group": "1/0/1",
-          "service": "write",
-          "source": "1.1.16"
-        }
-      },
-      "durationMs": 4122,
-      "id": "v2.group-write-over-tcp-dpt-1-001",
-      "observer": "xknx",
-      "peer": "knxd",
-      "peerVersion": "0.14.73",
-      "scenario": "group write over TCP (DPT 1.001)",
-      "status": "pass",
-      "suite": "v2"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "text": "21.5 \u00b0C",
-        "value": 21.5
-      },
-      "durationMs": 4407,
-      "id": "v2.group-read-over-tcp-dpt-9-001",
-      "observer": "xknx",
-      "peer": "knxd",
-      "peerVersion": "0.14.73",
-      "scenario": "group read over TCP (DPT 9.001)",
-      "status": "pass",
-      "suite": "v2"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 0,
-      "error": "no device management on the server",
-      "id": "v2.device-management-device-serial-number-m-propread",
-      "peer": "knxd",
-      "peerVersion": "0.14.73",
-      "scenario": "device management: device serial number (M_PropRead)",
-      "status": "unsupported",
-      "suite": "v2"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "frames": [
-          {
-            "raw": "BC110C0807E1008131"
-          }
-        ]
-      },
-      "durationMs": 1317,
-      "id": "v2.busmonitor-sees-a-write-l-busmon-ind-tp1-frame",
-      "observer": "xknx",
-      "peer": "knxd",
-      "peerVersion": "0.14.73",
-      "scenario": "busmonitor sees a write (L_Busmon.ind, TP1 frame)",
-      "status": "pass",
-      "suite": "v2"
-    },
-    {
       "client": "knxd",
       "clientVersion": "0.14.73",
       "durationMs": 0,
@@ -1253,7 +859,7 @@
       "data": {
         "channel": 1
       },
-      "durationMs": 310,
+      "durationMs": 674,
       "id": "tunnel.connect-and-disconnect",
       "peer": "knxd",
       "peerVersion": "0.14.73",
@@ -1272,7 +878,7 @@
           "source": "1.1.12"
         }
       },
-      "durationMs": 947,
+      "durationMs": 1546,
       "id": "tunnel.group-write-dpt-1-001",
       "observer": "xknx",
       "peer": "knxd",
@@ -1288,7 +894,7 @@
         "data": "0C33",
         "source": "1.1.13"
       },
-      "durationMs": 1544,
+      "durationMs": 2089,
       "id": "tunnel.group-read-response-dpt-9-001",
       "observer": "xknx",
       "peer": "knxd",
@@ -1308,7 +914,7 @@
           "source": "1.1.16"
         }
       },
-      "durationMs": 919,
+      "durationMs": 1414,
       "id": "dpt.dpt-1-001-on",
       "observer": "xknx",
       "peer": "knxd",
@@ -1328,7 +934,7 @@
           "source": "1.1.10"
         }
       },
-      "durationMs": 915,
+      "durationMs": 1360,
       "id": "dpt.dpt-1-001-off",
       "observer": "xknx",
       "peer": "knxd",
@@ -1348,7 +954,7 @@
           "source": "1.1.12"
         }
       },
-      "durationMs": 926,
+      "durationMs": 1425,
       "id": "dpt.dpt-5-001-100",
       "observer": "xknx",
       "peer": "knxd",
@@ -1368,7 +974,7 @@
           "source": "1.1.14"
         }
       },
-      "durationMs": 886,
+      "durationMs": 1246,
       "id": "dpt.dpt-5-010-200",
       "observer": "xknx",
       "peer": "knxd",
@@ -1388,7 +994,7 @@
           "source": "1.1.16"
         }
       },
-      "durationMs": 938,
+      "durationMs": 1353,
       "id": "dpt.dpt-7-001-4660",
       "observer": "xknx",
       "peer": "knxd",
@@ -1408,7 +1014,7 @@
           "source": "1.1.10"
         }
       },
-      "durationMs": 937,
+      "durationMs": 1354,
       "id": "dpt.dpt-9-001-21-5",
       "observer": "xknx",
       "peer": "knxd",
@@ -1428,7 +1034,7 @@
           "source": "1.1.12"
         }
       },
-      "durationMs": 948,
+      "durationMs": 1328,
       "id": "dpt.dpt-9-001-30",
       "observer": "xknx",
       "peer": "knxd",
@@ -1448,7 +1054,7 @@
           "source": "1.1.14"
         }
       },
-      "durationMs": 968,
+      "durationMs": 1377,
       "id": "dpt.dpt-9-004-1200",
       "observer": "xknx",
       "peer": "knxd",
@@ -1468,7 +1074,7 @@
           "source": "1.1.16"
         }
       },
-      "durationMs": 943,
+      "durationMs": 1380,
       "id": "dpt.dpt-12-001-305419896",
       "observer": "xknx",
       "peer": "knxd",
@@ -1488,7 +1094,7 @@
           "source": "1.1.10"
         }
       },
-      "durationMs": 920,
+      "durationMs": 1547,
       "id": "dpt.dpt-13-001-2",
       "observer": "xknx",
       "peer": "knxd",
@@ -1508,7 +1114,7 @@
           "source": "1.1.12"
         }
       },
-      "durationMs": 952,
+      "durationMs": 1419,
       "id": "dpt.dpt-14-056-1234-5",
       "observer": "xknx",
       "peer": "knxd",
@@ -1528,7 +1134,7 @@
           "source": "1.1.14"
         }
       },
-      "durationMs": 949,
+      "durationMs": 1759,
       "id": "dpt.dpt-16-000-knx-interop",
       "observer": "xknx",
       "peer": "knxd",
@@ -1586,14 +1192,14 @@
       "suite": "v2"
     },
     {
-      "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
       "data": {
         "address": "1.1.0",
-        "endpoint": "172.18.0.2:3671",
+        "endpoint": "172.21.0.2:3671",
         "name": "knx-interop"
       },
-      "durationMs": 3215,
+      "durationMs": 4192,
       "id": "tunnel.discover-multicast-search",
       "peer": "knxd",
       "peerVersion": "0.14.73",
@@ -1602,8 +1208,8 @@
       "suite": "tunnel"
     },
     {
-      "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
       "data": {
         "address": "1.1.0",
         "name": "knx-interop",
@@ -1613,7 +1219,401 @@
           "Tunnelling": 1
         }
       },
-      "durationMs": 190,
+      "durationMs": 752,
+      "id": "tunnel.describe",
+      "peer": "knxd",
+      "peerVersion": "0.14.73",
+      "scenario": "describe",
+      "status": "pass",
+      "suite": "tunnel"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "data": {
+        "address": "1.1.10",
+        "channel": 1
+      },
+      "durationMs": 678,
+      "id": "tunnel.connect-and-disconnect",
+      "peer": "knxd",
+      "peerVersion": "0.14.73",
+      "scenario": "connect and disconnect",
+      "status": "pass",
+      "suite": "tunnel"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "data": {
+        "seen": {
+          "data": "01",
+          "group": "1/0/1",
+          "service": "write",
+          "source": "1.1.12"
+        }
+      },
+      "durationMs": 2045,
+      "id": "tunnel.group-write-dpt-1-001",
+      "observer": "xknx",
+      "peer": "knxd",
+      "peerVersion": "0.14.73",
+      "scenario": "group write (DPT 1.001)",
+      "status": "pass",
+      "suite": "tunnel"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "data": {
+        "text": "21.5 \u00b0C",
+        "value": 21.5
+      },
+      "durationMs": 2014,
+      "id": "tunnel.group-read-response-dpt-9-001",
+      "observer": "xknx",
+      "peer": "knxd",
+      "peerVersion": "0.14.73",
+      "scenario": "group read/response (DPT 9.001)",
+      "status": "pass",
+      "suite": "tunnel"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "data": {
+        "seen": {
+          "data": "01",
+          "group": "1/1/1",
+          "service": "write",
+          "source": "1.1.16"
+        }
+      },
+      "durationMs": 1943,
+      "id": "dpt.dpt-1-001-on",
+      "observer": "xknx",
+      "peer": "knxd",
+      "peerVersion": "0.14.73",
+      "scenario": "DPT 1.001 on",
+      "status": "pass",
+      "suite": "dpt"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "data": {
+        "seen": {
+          "data": "00",
+          "group": "1/1/1",
+          "service": "write",
+          "source": "1.1.10"
+        }
+      },
+      "durationMs": 2016,
+      "id": "dpt.dpt-1-001-off",
+      "observer": "xknx",
+      "peer": "knxd",
+      "peerVersion": "0.14.73",
+      "scenario": "DPT 1.001 off",
+      "status": "pass",
+      "suite": "dpt"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "data": {
+        "seen": {
+          "data": "FF",
+          "group": "1/1/2",
+          "service": "write",
+          "source": "1.1.12"
+        }
+      },
+      "durationMs": 1782,
+      "id": "dpt.dpt-5-001-100",
+      "observer": "xknx",
+      "peer": "knxd",
+      "peerVersion": "0.14.73",
+      "scenario": "DPT 5.001 100",
+      "status": "pass",
+      "suite": "dpt"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "data": {
+        "seen": {
+          "data": "C8",
+          "group": "1/1/3",
+          "service": "write",
+          "source": "1.1.14"
+        }
+      },
+      "durationMs": 1591,
+      "id": "dpt.dpt-5-010-200",
+      "observer": "xknx",
+      "peer": "knxd",
+      "peerVersion": "0.14.73",
+      "scenario": "DPT 5.010 200",
+      "status": "pass",
+      "suite": "dpt"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "data": {
+        "seen": {
+          "data": "1234",
+          "group": "1/1/4",
+          "service": "write",
+          "source": "1.1.16"
+        }
+      },
+      "durationMs": 1606,
+      "id": "dpt.dpt-7-001-4660",
+      "observer": "xknx",
+      "peer": "knxd",
+      "peerVersion": "0.14.73",
+      "scenario": "DPT 7.001 4660",
+      "status": "pass",
+      "suite": "dpt"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "data": {
+        "seen": {
+          "data": "0C33",
+          "group": "1/1/5",
+          "service": "write",
+          "source": "1.1.10"
+        }
+      },
+      "durationMs": 1894,
+      "id": "dpt.dpt-9-001-21-5",
+      "observer": "xknx",
+      "peer": "knxd",
+      "peerVersion": "0.14.73",
+      "scenario": "DPT 9.001 21.5",
+      "status": "pass",
+      "suite": "dpt"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "data": {
+        "seen": {
+          "data": "8A24",
+          "group": "1/1/5",
+          "service": "write",
+          "source": "1.1.12"
+        }
+      },
+      "durationMs": 1675,
+      "id": "dpt.dpt-9-001-30",
+      "observer": "xknx",
+      "peer": "knxd",
+      "peerVersion": "0.14.73",
+      "scenario": "DPT 9.001 -30",
+      "status": "pass",
+      "suite": "dpt"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "data": {
+        "seen": {
+          "data": "3753",
+          "group": "1/1/6",
+          "service": "write",
+          "source": "1.1.14"
+        }
+      },
+      "durationMs": 1670,
+      "id": "dpt.dpt-9-004-1200",
+      "observer": "xknx",
+      "peer": "knxd",
+      "peerVersion": "0.14.73",
+      "scenario": "DPT 9.004 1200",
+      "status": "pass",
+      "suite": "dpt"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "data": {
+        "seen": {
+          "data": "12345678",
+          "group": "1/1/7",
+          "service": "write",
+          "source": "1.1.16"
+        }
+      },
+      "durationMs": 1744,
+      "id": "dpt.dpt-12-001-305419896",
+      "observer": "xknx",
+      "peer": "knxd",
+      "peerVersion": "0.14.73",
+      "scenario": "DPT 12.001 305419896",
+      "status": "pass",
+      "suite": "dpt"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "data": {
+        "seen": {
+          "data": "FFFFFFFE",
+          "group": "1/1/8",
+          "service": "write",
+          "source": "1.1.10"
+        }
+      },
+      "durationMs": 1772,
+      "id": "dpt.dpt-13-001-2",
+      "observer": "xknx",
+      "peer": "knxd",
+      "peerVersion": "0.14.73",
+      "scenario": "DPT 13.001 -2",
+      "status": "pass",
+      "suite": "dpt"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "data": {
+        "seen": {
+          "data": "449A5000",
+          "group": "1/1/9",
+          "service": "write",
+          "source": "1.1.12"
+        }
+      },
+      "durationMs": 1763,
+      "id": "dpt.dpt-14-056-1234-5",
+      "observer": "xknx",
+      "peer": "knxd",
+      "peerVersion": "0.14.73",
+      "scenario": "DPT 14.056 1234.5",
+      "status": "pass",
+      "suite": "dpt"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "data": {
+        "seen": {
+          "data": "4B4E5820696E7465726F70000000",
+          "group": "1/1/10",
+          "service": "write",
+          "source": "1.1.14"
+        }
+      },
+      "durationMs": 1835,
+      "id": "dpt.dpt-16-000-knx-interop",
+      "observer": "xknx",
+      "peer": "knxd",
+      "peerVersion": "0.14.73",
+      "scenario": "DPT 16.000 KNX interop",
+      "status": "pass",
+      "suite": "dpt"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "data": {
+        "seen": {
+          "data": "01",
+          "group": "1/0/1",
+          "service": "write",
+          "source": "1.1.16"
+        }
+      },
+      "durationMs": 4722,
+      "id": "v2.group-write-over-tcp-dpt-1-001",
+      "observer": "xknx",
+      "peer": "knxd",
+      "peerVersion": "0.14.73",
+      "scenario": "group write over TCP (DPT 1.001)",
+      "status": "pass",
+      "suite": "v2"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "data": {
+        "text": "21.5 \u00b0C",
+        "value": 21.5
+      },
+      "durationMs": 4765,
+      "id": "v2.group-read-over-tcp-dpt-9-001",
+      "observer": "xknx",
+      "peer": "knxd",
+      "peerVersion": "0.14.73",
+      "scenario": "group read over TCP (DPT 9.001)",
+      "status": "pass",
+      "suite": "v2"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "durationMs": 0,
+      "error": "no device management on the server",
+      "id": "v2.device-management-device-serial-number-m-propread",
+      "peer": "knxd",
+      "peerVersion": "0.14.73",
+      "scenario": "device management: device serial number (M_PropRead)",
+      "status": "unsupported",
+      "suite": "v2"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "data": {
+        "frames": [
+          {
+            "raw": "BC110C0807E1008131"
+          }
+        ]
+      },
+      "durationMs": 1670,
+      "id": "v2.busmonitor-sees-a-write-l-busmon-ind-tp1-frame",
+      "observer": "xknx",
+      "peer": "knxd",
+      "peerVersion": "0.14.73",
+      "scenario": "busmonitor sees a write (L_Busmon.ind, TP1 frame)",
+      "status": "pass",
+      "suite": "v2"
+    },
+    {
+      "client": "cbsigma",
+      "clientVersion": "v0.2.1",
+      "data": {
+        "address": "1.1.0",
+        "endpoint": "172.21.0.2:3671",
+        "name": "knx-interop"
+      },
+      "durationMs": 3434,
+      "id": "tunnel.discover-multicast-search",
+      "peer": "knxd",
+      "peerVersion": "0.14.73",
+      "scenario": "discover (multicast search)",
+      "status": "pass",
+      "suite": "tunnel"
+    },
+    {
+      "client": "cbsigma",
+      "clientVersion": "v0.2.1",
+      "data": {
+        "address": "1.1.0",
+        "name": "knx-interop",
+        "services": {
+          "Core": 1,
+          "DeviceManagement": 1,
+          "Tunnelling": 1
+        }
+      },
+      "durationMs": 293,
       "id": "tunnel.describe",
       "peer": "knxd",
       "peerVersion": "0.14.73",
@@ -1623,12 +1623,12 @@
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "data": {
         "address": "1.1.11",
         "channel": 1
       },
-      "durationMs": 208,
+      "durationMs": 344,
       "id": "tunnel.connect-and-disconnect",
       "peer": "knxd",
       "peerVersion": "0.14.73",
@@ -1638,7 +1638,7 @@
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "data": {
         "seen": {
           "data": "01",
@@ -1647,7 +1647,7 @@
           "source": "1.1.13"
         }
       },
-      "durationMs": 800,
+      "durationMs": 1136,
       "id": "tunnel.group-write-dpt-1-001",
       "observer": "xknx",
       "peer": "knxd",
@@ -1658,13 +1658,13 @@
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "data": {
         "data": "0C33",
         "source": "1.1.14",
         "value": 21.5
       },
-      "durationMs": 1163,
+      "durationMs": 1458,
       "id": "tunnel.group-read-response-dpt-9-001",
       "observer": "xknx",
       "peer": "knxd",
@@ -1675,7 +1675,7 @@
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "data": {
         "seen": {
           "data": "01",
@@ -1684,7 +1684,7 @@
           "source": "1.1.17"
         }
       },
-      "durationMs": 803,
+      "durationMs": 1197,
       "id": "dpt.dpt-1-001-on",
       "observer": "xknx",
       "peer": "knxd",
@@ -1695,7 +1695,7 @@
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "data": {
         "seen": {
           "data": "00",
@@ -1704,7 +1704,7 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 826,
+      "durationMs": 1350,
       "id": "dpt.dpt-1-001-off",
       "observer": "xknx",
       "peer": "knxd",
@@ -1715,7 +1715,7 @@
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "data": {
         "seen": {
           "data": "FF",
@@ -1724,7 +1724,7 @@
           "source": "1.1.13"
         }
       },
-      "durationMs": 807,
+      "durationMs": 1133,
       "id": "dpt.dpt-5-001-100",
       "observer": "xknx",
       "peer": "knxd",
@@ -1735,7 +1735,7 @@
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "data": {
         "seen": {
           "data": "C8",
@@ -1744,7 +1744,7 @@
           "source": "1.1.15"
         }
       },
-      "durationMs": 807,
+      "durationMs": 1218,
       "id": "dpt.dpt-5-010-200",
       "observer": "xknx",
       "peer": "knxd",
@@ -1755,7 +1755,7 @@
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "data": {
         "seen": {
           "data": "1234",
@@ -1764,7 +1764,7 @@
           "source": "1.1.17"
         }
       },
-      "durationMs": 823,
+      "durationMs": 1174,
       "id": "dpt.dpt-7-001-4660",
       "observer": "xknx",
       "peer": "knxd",
@@ -1775,7 +1775,7 @@
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "data": {
         "seen": {
           "data": "0C33",
@@ -1784,7 +1784,7 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 839,
+      "durationMs": 1174,
       "id": "dpt.dpt-9-001-21-5",
       "observer": "xknx",
       "peer": "knxd",
@@ -1795,7 +1795,7 @@
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "data": {
         "seen": {
           "data": "8A24",
@@ -1804,7 +1804,7 @@
           "source": "1.1.13"
         }
       },
-      "durationMs": 810,
+      "durationMs": 1275,
       "id": "dpt.dpt-9-001-30",
       "observer": "xknx",
       "peer": "knxd",
@@ -1815,7 +1815,7 @@
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "data": {
         "seen": {
           "data": "3753",
@@ -1824,7 +1824,7 @@
           "source": "1.1.15"
         }
       },
-      "durationMs": 816,
+      "durationMs": 1223,
       "id": "dpt.dpt-9-004-1200",
       "observer": "xknx",
       "peer": "knxd",
@@ -1835,7 +1835,7 @@
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "data": {
         "seen": {
           "data": "12345678",
@@ -1844,7 +1844,7 @@
           "source": "1.1.17"
         }
       },
-      "durationMs": 807,
+      "durationMs": 1218,
       "id": "dpt.dpt-12-001-305419896",
       "observer": "xknx",
       "peer": "knxd",
@@ -1855,7 +1855,7 @@
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "data": {
         "seen": {
           "data": "FFFFFFFE",
@@ -1864,7 +1864,7 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 829,
+      "durationMs": 1133,
       "id": "dpt.dpt-13-001-2",
       "observer": "xknx",
       "peer": "knxd",
@@ -1875,7 +1875,7 @@
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "data": {
         "seen": {
           "data": "449A5000",
@@ -1884,7 +1884,7 @@
           "source": "1.1.13"
         }
       },
-      "durationMs": 811,
+      "durationMs": 1146,
       "id": "dpt.dpt-14-056-1234-5",
       "observer": "xknx",
       "peer": "knxd",
@@ -1895,7 +1895,7 @@
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "data": {
         "seen": {
           "data": "4B4E5820696E7465726F70000000",
@@ -1904,7 +1904,7 @@
           "source": "1.1.15"
         }
       },
-      "durationMs": 790,
+      "durationMs": 1154,
       "id": "dpt.dpt-16-000-knx-interop",
       "observer": "xknx",
       "peer": "knxd",
@@ -1915,7 +1915,7 @@
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "data": {
         "seen": {
           "data": "01",
@@ -1924,7 +1924,7 @@
           "source": "1.1.17"
         }
       },
-      "durationMs": 823,
+      "durationMs": 1111,
       "id": "v2.group-write-over-tcp-dpt-1-001",
       "observer": "xknx",
       "peer": "knxd",
@@ -1935,13 +1935,13 @@
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "data": {
         "data": "0C33",
         "source": "1.1.10",
         "value": 21.5
       },
-      "durationMs": 1130,
+      "durationMs": 1597,
       "id": "v2.group-read-over-tcp-dpt-9-001",
       "observer": "xknx",
       "peer": "knxd",
@@ -1952,7 +1952,7 @@
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "durationMs": 0,
       "error": "no device management on the client",
       "id": "v2.device-management-device-serial-number-m-propread",
@@ -1964,7 +1964,7 @@
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "data": {
         "frames": [
           {
@@ -1972,7 +1972,7 @@
           }
         ]
       },
-      "durationMs": 1173,
+      "durationMs": 1619,
       "id": "v2.busmonitor-sees-a-write-l-busmon-ind-tp1-frame",
       "observer": "xknx",
       "peer": "knxd",
@@ -2346,13 +2346,13 @@
       "clientVersion": "4.1.1",
       "data": {
         "address": "1.1.0",
-        "endpoint": "172.18.0.2:3671",
+        "endpoint": "172.21.0.2:3671",
         "name": "knx-interop"
       },
-      "durationMs": 3408,
+      "durationMs": 3565,
       "id": "tunnel.discover-multicast-search",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "discover (multicast search)",
       "status": "pass",
       "suite": "tunnel"
@@ -2367,10 +2367,10 @@
           "Tunnelling": 1
         }
       },
-      "durationMs": 363,
+      "durationMs": 534,
       "id": "tunnel.describe",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "describe",
       "status": "pass",
       "suite": "tunnel"
@@ -2382,10 +2382,10 @@
         "address": "1.1.10",
         "channel": 1
       },
-      "durationMs": 371,
+      "durationMs": 607,
       "id": "tunnel.connect-and-disconnect",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "connect and disconnect",
       "status": "pass",
       "suite": "tunnel"
@@ -2401,11 +2401,11 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 1351,
+      "durationMs": 1840,
       "id": "tunnel.group-write-dpt-1-001",
       "observer": "calimero-tools",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "group write (DPT 1.001)",
       "status": "pass",
       "suite": "tunnel"
@@ -2418,11 +2418,11 @@
         "source": "1.3.250",
         "value": 21.5
       },
-      "durationMs": 3725,
+      "durationMs": 4011,
       "id": "tunnel.group-read-response-dpt-9-001",
       "observer": "knxultimate",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "group read/response (DPT 9.001)",
       "status": "pass",
       "suite": "tunnel"
@@ -2438,11 +2438,11 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 1411,
+      "durationMs": 1883,
       "id": "dpt.dpt-1-001-on",
       "observer": "calimero-tools",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 1.001 on",
       "status": "pass",
       "suite": "dpt"
@@ -2458,11 +2458,11 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 1359,
+      "durationMs": 1897,
       "id": "dpt.dpt-1-001-off",
       "observer": "calimero-tools",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 1.001 off",
       "status": "pass",
       "suite": "dpt"
@@ -2478,11 +2478,11 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 1478,
+      "durationMs": 1985,
       "id": "dpt.dpt-5-001-100",
       "observer": "calimero-tools",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 5.001 100",
       "status": "pass",
       "suite": "dpt"
@@ -2498,11 +2498,11 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 1499,
+      "durationMs": 1732,
       "id": "dpt.dpt-5-010-200",
       "observer": "calimero-tools",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 5.010 200",
       "status": "pass",
       "suite": "dpt"
@@ -2518,11 +2518,11 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 1370,
+      "durationMs": 1785,
       "id": "dpt.dpt-7-001-4660",
       "observer": "calimero-tools",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 7.001 4660",
       "status": "pass",
       "suite": "dpt"
@@ -2538,11 +2538,11 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 1352,
+      "durationMs": 1735,
       "id": "dpt.dpt-9-001-21-5",
       "observer": "calimero-tools",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 9.001 21.5",
       "status": "pass",
       "suite": "dpt"
@@ -2558,11 +2558,11 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 1476,
+      "durationMs": 1747,
       "id": "dpt.dpt-9-001-30",
       "observer": "calimero-tools",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 9.001 -30",
       "status": "pass",
       "suite": "dpt"
@@ -2575,14 +2575,14 @@
           "data": "3753",
           "group": "1/1/6",
           "service": "write",
-          "source": "1.1.12"
+          "source": "1.1.11"
         }
       },
-      "durationMs": 1471,
+      "durationMs": 1792,
       "id": "dpt.dpt-9-004-1200",
       "observer": "calimero-tools",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 9.004 1200",
       "status": "pass",
       "suite": "dpt"
@@ -2595,14 +2595,14 @@
           "data": "12345678",
           "group": "1/1/7",
           "service": "write",
-          "source": "1.1.12"
+          "source": "1.1.11"
         }
       },
-      "durationMs": 1357,
+      "durationMs": 1727,
       "id": "dpt.dpt-12-001-305419896",
       "observer": "calimero-tools",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 12.001 305419896",
       "status": "pass",
       "suite": "dpt"
@@ -2615,14 +2615,14 @@
           "data": "FFFFFFFE",
           "group": "1/1/8",
           "service": "write",
-          "source": "1.1.12"
+          "source": "1.1.11"
         }
       },
-      "durationMs": 1370,
+      "durationMs": 1614,
       "id": "dpt.dpt-13-001-2",
       "observer": "calimero-tools",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 13.001 -2",
       "status": "pass",
       "suite": "dpt"
@@ -2635,14 +2635,14 @@
           "data": "449A5000",
           "group": "1/1/9",
           "service": "write",
-          "source": "1.1.12"
+          "source": "1.1.11"
         }
       },
-      "durationMs": 1311,
+      "durationMs": 1649,
       "id": "dpt.dpt-14-056-1234-5",
       "observer": "calimero-tools",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 14.056 1234.5",
       "status": "pass",
       "suite": "dpt"
@@ -2655,14 +2655,14 @@
           "data": "4B4E5820696E7465726F70000000",
           "group": "1/1/10",
           "service": "write",
-          "source": "1.1.12"
+          "source": "1.1.11"
         }
       },
-      "durationMs": 1342,
+      "durationMs": 1888,
       "id": "dpt.dpt-16-000-knx-interop",
       "observer": "calimero-tools",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 16.000 KNX interop",
       "status": "pass",
       "suite": "dpt"
@@ -2675,14 +2675,14 @@
           "data": "01",
           "group": "1/0/1",
           "service": "write",
-          "source": "1.1.12"
+          "source": "1.1.11"
         }
       },
-      "durationMs": 1358,
+      "durationMs": 1750,
       "id": "v2.group-write-over-tcp-dpt-1-001",
       "observer": "calimero-tools",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "group write over TCP (DPT 1.001)",
       "status": "pass",
       "suite": "v2"
@@ -2695,11 +2695,11 @@
         "source": "1.3.250",
         "value": 21.5
       },
-      "durationMs": 3741,
+      "durationMs": 4196,
       "id": "v2.group-read-over-tcp-dpt-9-001",
       "observer": "knxultimate",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "group read over TCP (DPT 9.001)",
       "status": "pass",
       "suite": "v2"
@@ -2711,7 +2711,7 @@
       "error": "no device management on the client",
       "id": "v2.device-management-device-serial-number-m-propread",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "device management: device serial number (M_PropRead)",
       "status": "unsupported",
       "suite": "v2"
@@ -2723,61 +2723,61 @@
       "error": "no busmonitor on the client",
       "id": "v2.busmonitor-sees-a-write-l-busmon-ind-tp1-frame",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "busmonitor sees a write (L_Busmon.ind, TP1 frame)",
       "status": "unsupported",
       "suite": "v2"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "address": "1.1.0",
-        "endpoint": "172.18.0.2:3671",
+        "endpoint": "172.21.0.2:3671",
         "name": "knx-interop"
       },
-      "durationMs": 3336,
+      "durationMs": 3729,
       "id": "tunnel.discover-multicast-search",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "discover (multicast search)",
       "status": "pass",
       "suite": "tunnel"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "address": "1.1.0",
         "name": "knx-interop",
         "services": {}
       },
-      "durationMs": 5313,
+      "durationMs": 5772,
       "id": "tunnel.describe",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "describe",
       "status": "pass",
       "suite": "tunnel"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "address": "1.3.250",
         "channel": 1
       },
-      "durationMs": 2653,
+      "durationMs": 2896,
       "id": "tunnel.connect-and-disconnect",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "connect and disconnect",
       "status": "pass",
       "suite": "tunnel"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "01",
@@ -2786,35 +2786,35 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 4243,
+      "durationMs": 3707,
       "id": "tunnel.group-write-dpt-1-001",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "group write (DPT 1.001)",
       "status": "pass",
       "suite": "tunnel"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "data": "0C33",
         "source": "1.1.10",
         "value": 21.5
       },
-      "durationMs": 3300,
+      "durationMs": 3646,
       "id": "tunnel.group-read-response-dpt-9-001",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "group read/response (DPT 9.001)",
       "status": "pass",
       "suite": "tunnel"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "01",
@@ -2823,18 +2823,18 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 4267,
+      "durationMs": 3558,
       "id": "dpt.dpt-1-001-on",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 1.001 on",
       "status": "pass",
       "suite": "dpt"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "00",
@@ -2843,18 +2843,18 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 4186,
+      "durationMs": 3522,
       "id": "dpt.dpt-1-001-off",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 1.001 off",
       "status": "pass",
       "suite": "dpt"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "FF",
@@ -2863,18 +2863,18 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 4229,
+      "durationMs": 3545,
       "id": "dpt.dpt-5-001-100",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 5.001 100",
       "status": "pass",
       "suite": "dpt"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "C8",
@@ -2883,18 +2883,18 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 4249,
+      "durationMs": 3577,
       "id": "dpt.dpt-5-010-200",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 5.010 200",
       "status": "pass",
       "suite": "dpt"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "1234",
@@ -2903,18 +2903,18 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 4263,
+      "durationMs": 3485,
       "id": "dpt.dpt-7-001-4660",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 7.001 4660",
       "status": "pass",
       "suite": "dpt"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "0C33",
@@ -2923,18 +2923,18 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 4247,
+      "durationMs": 3501,
       "id": "dpt.dpt-9-001-21-5",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 9.001 21.5",
       "status": "pass",
       "suite": "dpt"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "8A24",
@@ -2943,18 +2943,18 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 4256,
+      "durationMs": 3499,
       "id": "dpt.dpt-9-001-30",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 9.001 -30",
       "status": "pass",
       "suite": "dpt"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "3753",
@@ -2963,18 +2963,18 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 4239,
+      "durationMs": 3528,
       "id": "dpt.dpt-9-004-1200",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 9.004 1200",
       "status": "pass",
       "suite": "dpt"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "12345678",
@@ -2983,18 +2983,18 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 4240,
+      "durationMs": 3725,
       "id": "dpt.dpt-12-001-305419896",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 12.001 305419896",
       "status": "pass",
       "suite": "dpt"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "FFFFFFFE",
@@ -3003,18 +3003,18 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 4265,
+      "durationMs": 3883,
       "id": "dpt.dpt-13-001-2",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 13.001 -2",
       "status": "pass",
       "suite": "dpt"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "449A5000",
@@ -3023,18 +3023,18 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 4214,
+      "durationMs": 3919,
       "id": "dpt.dpt-14-056-1234-5",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 14.056 1234.5",
       "status": "pass",
       "suite": "dpt"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "4B4E5820696E7465726F70000000",
@@ -3043,18 +3043,18 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 4220,
+      "durationMs": 4724,
       "id": "dpt.dpt-16-000-knx-interop",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 16.000 KNX interop",
       "status": "pass",
       "suite": "dpt"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "seen": {
           "data": "01",
@@ -3063,441 +3063,52 @@
           "source": "1.3.250"
         }
       },
-      "durationMs": 2202,
+      "durationMs": 2464,
       "id": "v2.group-write-over-tcp-dpt-1-001",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "group write over TCP (DPT 1.001)",
       "status": "pass",
       "suite": "v2"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "data": "0C33",
         "source": "1.1.10",
         "value": 21.5
       },
-      "durationMs": 1285,
+      "durationMs": 1792,
       "id": "v2.group-read-over-tcp-dpt-9-001",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "group read over TCP (DPT 9.001)",
       "status": "pass",
       "suite": "v2"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "durationMs": 0,
       "error": "no device management on the client",
       "id": "v2.device-management-device-serial-number-m-propread",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "device management: device serial number (M_PropRead)",
       "status": "unsupported",
       "suite": "v2"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "durationMs": 0,
       "error": "no busmonitor on the client",
       "id": "v2.busmonitor-sees-a-write-l-busmon-ind-tp1-frame",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "busmonitor sees a write (L_Busmon.ind, TP1 frame)",
-      "status": "unsupported",
-      "suite": "v2"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "address": "1.1.0",
-        "endpoint": "172.18.0.2:3671",
-        "name": "knx-interop"
-      },
-      "durationMs": 3432,
-      "id": "tunnel.discover-multicast-search",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "discover (multicast search)",
-      "status": "pass",
-      "suite": "tunnel"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "address": "1.1.0",
-        "name": "knx-interop",
-        "services": {
-          "Core": 2,
-          "DeviceManagement": 2,
-          "Tunnelling": 2
-        }
-      },
-      "durationMs": 406,
-      "id": "tunnel.describe",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "describe",
-      "status": "pass",
-      "suite": "tunnel"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "address": "1.1.10",
-        "channel": 1
-      },
-      "durationMs": 517,
-      "id": "tunnel.connect-and-disconnect",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "connect and disconnect",
-      "status": "pass",
-      "suite": "tunnel"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "01",
-          "group": "1/0/1",
-          "service": "write",
-          "source": "1.1.11"
-        }
-      },
-      "durationMs": 1110,
-      "id": "tunnel.group-write-dpt-1-001",
-      "observer": "xknx",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "group write (DPT 1.001)",
-      "status": "pass",
-      "suite": "tunnel"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "text": "21.5 \u00b0C",
-        "value": 21.5
-      },
-      "durationMs": 1366,
-      "id": "tunnel.group-read-response-dpt-9-001",
-      "observer": "xknx",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "group read/response (DPT 9.001)",
-      "status": "pass",
-      "suite": "tunnel"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "01",
-          "group": "1/1/1",
-          "service": "write",
-          "source": "1.1.11"
-        }
-      },
-      "durationMs": 1109,
-      "id": "dpt.dpt-1-001-on",
-      "observer": "xknx",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "DPT 1.001 on",
-      "status": "pass",
-      "suite": "dpt"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "00",
-          "group": "1/1/1",
-          "service": "write",
-          "source": "1.1.11"
-        }
-      },
-      "durationMs": 1091,
-      "id": "dpt.dpt-1-001-off",
-      "observer": "xknx",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "DPT 1.001 off",
-      "status": "pass",
-      "suite": "dpt"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "FF",
-          "group": "1/1/2",
-          "service": "write",
-          "source": "1.1.11"
-        }
-      },
-      "durationMs": 1127,
-      "id": "dpt.dpt-5-001-100",
-      "observer": "xknx",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "DPT 5.001 100",
-      "status": "pass",
-      "suite": "dpt"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "C8",
-          "group": "1/1/3",
-          "service": "write",
-          "source": "1.1.11"
-        }
-      },
-      "durationMs": 1074,
-      "id": "dpt.dpt-5-010-200",
-      "observer": "xknx",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "DPT 5.010 200",
-      "status": "pass",
-      "suite": "dpt"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "1234",
-          "group": "1/1/4",
-          "service": "write",
-          "source": "1.1.11"
-        }
-      },
-      "durationMs": 1097,
-      "id": "dpt.dpt-7-001-4660",
-      "observer": "xknx",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "DPT 7.001 4660",
-      "status": "pass",
-      "suite": "dpt"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "0C33",
-          "group": "1/1/5",
-          "service": "write",
-          "source": "1.1.11"
-        }
-      },
-      "durationMs": 1091,
-      "id": "dpt.dpt-9-001-21-5",
-      "observer": "xknx",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "DPT 9.001 21.5",
-      "status": "pass",
-      "suite": "dpt"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "8A24",
-          "group": "1/1/5",
-          "service": "write",
-          "source": "1.1.11"
-        }
-      },
-      "durationMs": 1127,
-      "id": "dpt.dpt-9-001-30",
-      "observer": "xknx",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "DPT 9.001 -30",
-      "status": "pass",
-      "suite": "dpt"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "3753",
-          "group": "1/1/6",
-          "service": "write",
-          "source": "1.1.11"
-        }
-      },
-      "durationMs": 1111,
-      "id": "dpt.dpt-9-004-1200",
-      "observer": "xknx",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "DPT 9.004 1200",
-      "status": "pass",
-      "suite": "dpt"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "12345678",
-          "group": "1/1/7",
-          "service": "write",
-          "source": "1.1.11"
-        }
-      },
-      "durationMs": 1081,
-      "id": "dpt.dpt-12-001-305419896",
-      "observer": "xknx",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "DPT 12.001 305419896",
-      "status": "pass",
-      "suite": "dpt"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "FFFFFFFE",
-          "group": "1/1/8",
-          "service": "write",
-          "source": "1.1.11"
-        }
-      },
-      "durationMs": 1098,
-      "id": "dpt.dpt-13-001-2",
-      "observer": "xknx",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "DPT 13.001 -2",
-      "status": "pass",
-      "suite": "dpt"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "449A5000",
-          "group": "1/1/9",
-          "service": "write",
-          "source": "1.1.11"
-        }
-      },
-      "durationMs": 1102,
-      "id": "dpt.dpt-14-056-1234-5",
-      "observer": "xknx",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "DPT 14.056 1234.5",
-      "status": "pass",
-      "suite": "dpt"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "4B4E5820696E7465726F70000000",
-          "group": "1/1/10",
-          "service": "write",
-          "source": "1.1.11"
-        }
-      },
-      "durationMs": 1107,
-      "id": "dpt.dpt-16-000-knx-interop",
-      "observer": "xknx",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "DPT 16.000 KNX interop",
-      "status": "pass",
-      "suite": "dpt"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "seen": {
-          "data": "01",
-          "group": "1/0/1",
-          "service": "write",
-          "source": "1.1.11"
-        }
-      },
-      "durationMs": 1141,
-      "id": "v2.group-write-over-tcp-dpt-1-001",
-      "observer": "xknx",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "group write over TCP (DPT 1.001)",
-      "status": "pass",
-      "suite": "v2"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "text": "21.5 \u00b0C",
-        "value": 21.5
-      },
-      "durationMs": 1344,
-      "id": "v2.group-read-over-tcp-dpt-9-001",
-      "observer": "xknx",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "group read over TCP (DPT 9.001)",
-      "status": "pass",
-      "suite": "v2"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "data": "000000000000"
-      },
-      "durationMs": 421,
-      "id": "v2.device-management-device-serial-number-m-propread",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "device management: device serial number (M_PropRead)",
-      "status": "pass",
-      "suite": "v2"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 0,
-      "error": "no busmonitor on the server",
-      "id": "v2.busmonitor-sees-a-write-l-busmon-ind-tp1-frame",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "busmonitor sees a write (L_Busmon.ind, TP1 frame)",
       "status": "unsupported",
       "suite": "v2"
@@ -3509,7 +3120,7 @@
       "error": "The Debian package has no eibnetsearch/eibnetdescribe tools; knxd has no DPT codec, writes send the octets given with --data.",
       "id": "tunnel.discover-multicast-search",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "discover (multicast search)",
       "status": "unsupported",
       "suite": "tunnel"
@@ -3521,7 +3132,7 @@
       "error": "The Debian package has no eibnetsearch/eibnetdescribe tools; knxd has no DPT codec, writes send the octets given with --data.",
       "id": "tunnel.describe",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "describe",
       "status": "unsupported",
       "suite": "tunnel"
@@ -3532,10 +3143,10 @@
       "data": {
         "channel": 1
       },
-      "durationMs": 306,
+      "durationMs": 731,
       "id": "tunnel.connect-and-disconnect",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "connect and disconnect",
       "status": "pass",
       "suite": "tunnel"
@@ -3551,11 +3162,11 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 1030,
+      "durationMs": 1798,
       "id": "tunnel.group-write-dpt-1-001",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "group write (DPT 1.001)",
       "status": "pass",
       "suite": "tunnel"
@@ -3567,11 +3178,11 @@
         "data": "0C33",
         "source": "1.1.10"
       },
-      "durationMs": 1535,
+      "durationMs": 2171,
       "id": "tunnel.group-read-response-dpt-9-001",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "group read/response (DPT 9.001)",
       "status": "pass",
       "suite": "tunnel"
@@ -3587,11 +3198,11 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 993,
+      "durationMs": 1597,
       "id": "dpt.dpt-1-001-on",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 1.001 on",
       "status": "pass",
       "suite": "dpt"
@@ -3607,11 +3218,11 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 1020,
+      "durationMs": 1585,
       "id": "dpt.dpt-1-001-off",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 1.001 off",
       "status": "pass",
       "suite": "dpt"
@@ -3627,11 +3238,11 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 1073,
+      "durationMs": 1606,
       "id": "dpt.dpt-5-001-100",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 5.001 100",
       "status": "pass",
       "suite": "dpt"
@@ -3647,11 +3258,11 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 1002,
+      "durationMs": 1454,
       "id": "dpt.dpt-5-010-200",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 5.010 200",
       "status": "pass",
       "suite": "dpt"
@@ -3667,11 +3278,11 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 1010,
+      "durationMs": 1646,
       "id": "dpt.dpt-7-001-4660",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 7.001 4660",
       "status": "pass",
       "suite": "dpt"
@@ -3687,11 +3298,11 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 1028,
+      "durationMs": 1492,
       "id": "dpt.dpt-9-001-21-5",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 9.001 21.5",
       "status": "pass",
       "suite": "dpt"
@@ -3707,11 +3318,11 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 1027,
+      "durationMs": 1523,
       "id": "dpt.dpt-9-001-30",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 9.001 -30",
       "status": "pass",
       "suite": "dpt"
@@ -3727,11 +3338,11 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 998,
+      "durationMs": 1398,
       "id": "dpt.dpt-9-004-1200",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 9.004 1200",
       "status": "pass",
       "suite": "dpt"
@@ -3747,11 +3358,11 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 1009,
+      "durationMs": 1592,
       "id": "dpt.dpt-12-001-305419896",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 12.001 305419896",
       "status": "pass",
       "suite": "dpt"
@@ -3767,11 +3378,11 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 1048,
+      "durationMs": 1513,
       "id": "dpt.dpt-13-001-2",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 13.001 -2",
       "status": "pass",
       "suite": "dpt"
@@ -3787,11 +3398,11 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 1009,
+      "durationMs": 1394,
       "id": "dpt.dpt-14-056-1234-5",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 14.056 1234.5",
       "status": "pass",
       "suite": "dpt"
@@ -3807,11 +3418,11 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 1006,
+      "durationMs": 1364,
       "id": "dpt.dpt-16-000-knx-interop",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 16.000 KNX interop",
       "status": "pass",
       "suite": "dpt"
@@ -3823,7 +3434,7 @@
       "error": "no TCP on the client",
       "id": "v2.group-write-over-tcp-dpt-1-001",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "group write over TCP (DPT 1.001)",
       "status": "unsupported",
       "suite": "v2"
@@ -3835,7 +3446,7 @@
       "error": "no TCP on the client",
       "id": "v2.group-read-over-tcp-dpt-9-001",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "group read over TCP (DPT 9.001)",
       "status": "unsupported",
       "suite": "v2"
@@ -3847,7 +3458,7 @@
       "error": "no device management on the client",
       "id": "v2.device-management-device-serial-number-m-propread",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "device management: device serial number (M_PropRead)",
       "status": "unsupported",
       "suite": "v2"
@@ -3859,30 +3470,30 @@
       "error": "no busmonitor on the client",
       "id": "v2.busmonitor-sees-a-write-l-busmon-ind-tp1-frame",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "busmonitor sees a write (L_Busmon.ind, TP1 frame)",
       "status": "unsupported",
       "suite": "v2"
     },
     {
-      "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
       "data": {
         "address": "1.1.0",
-        "endpoint": "172.18.0.2:3671",
+        "endpoint": "172.21.0.2:3671",
         "name": "knx-interop"
       },
-      "durationMs": 3231,
+      "durationMs": 4592,
       "id": "tunnel.discover-multicast-search",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "discover (multicast search)",
       "status": "pass",
       "suite": "tunnel"
     },
     {
-      "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
       "data": {
         "address": "1.1.0",
         "name": "knx-interop",
@@ -3892,149 +3503,148 @@
           "Tunnelling": 2
         }
       },
-      "durationMs": 247,
+      "durationMs": 1641,
       "id": "tunnel.describe",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "describe",
       "status": "pass",
       "suite": "tunnel"
     },
     {
-      "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
       "data": {
         "address": "1.1.10",
-        "channel": 2
+        "channel": 1
       },
-      "durationMs": 206,
+      "durationMs": 2100,
       "id": "tunnel.connect-and-disconnect",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "connect and disconnect",
       "status": "pass",
       "suite": "tunnel"
     },
     {
-      "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
       "data": {
         "seen": {
           "data": "01",
           "group": "1/0/1",
           "service": "write",
-          "source": "1.1.11"
+          "source": "1.1.12"
         }
       },
-      "durationMs": 819,
+      "durationMs": 4863,
       "id": "tunnel.group-write-dpt-1-001",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "group write (DPT 1.001)",
       "status": "pass",
       "suite": "tunnel"
     },
     {
-      "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
       "data": {
-        "data": "0C33",
-        "source": "1.1.10",
+        "text": "21.5 \u00b0C",
         "value": 21.5
       },
-      "durationMs": 1167,
+      "durationMs": 3682,
       "id": "tunnel.group-read-response-dpt-9-001",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "group read/response (DPT 9.001)",
       "status": "pass",
       "suite": "tunnel"
     },
     {
-      "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
       "data": {
         "seen": {
           "data": "01",
           "group": "1/1/1",
           "service": "write",
-          "source": "1.1.11"
+          "source": "1.1.12"
         }
       },
-      "durationMs": 800,
+      "durationMs": 2111,
       "id": "dpt.dpt-1-001-on",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 1.001 on",
       "status": "pass",
       "suite": "dpt"
     },
     {
-      "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
       "data": {
         "seen": {
           "data": "00",
           "group": "1/1/1",
           "service": "write",
-          "source": "1.1.11"
+          "source": "1.1.12"
         }
       },
-      "durationMs": 825,
+      "durationMs": 2155,
       "id": "dpt.dpt-1-001-off",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 1.001 off",
       "status": "pass",
       "suite": "dpt"
     },
     {
-      "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
       "data": {
         "seen": {
           "data": "FF",
           "group": "1/1/2",
           "service": "write",
-          "source": "1.1.11"
+          "source": "1.1.12"
         }
       },
-      "durationMs": 830,
+      "durationMs": 2100,
       "id": "dpt.dpt-5-001-100",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 5.001 100",
       "status": "pass",
       "suite": "dpt"
     },
     {
-      "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
       "data": {
         "seen": {
           "data": "C8",
           "group": "1/1/3",
           "service": "write",
-          "source": "1.1.11"
+          "source": "1.1.10"
         }
       },
-      "durationMs": 801,
+      "durationMs": 1972,
       "id": "dpt.dpt-5-010-200",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 5.010 200",
       "status": "pass",
       "suite": "dpt"
     },
     {
-      "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
       "data": {
         "seen": {
           "data": "1234",
@@ -4043,18 +3653,18 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 831,
+      "durationMs": 2029,
       "id": "dpt.dpt-7-001-4660",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 7.001 4660",
       "status": "pass",
       "suite": "dpt"
     },
     {
-      "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
       "data": {
         "seen": {
           "data": "0C33",
@@ -4063,18 +3673,18 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 901,
+      "durationMs": 2156,
       "id": "dpt.dpt-9-001-21-5",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 9.001 21.5",
       "status": "pass",
       "suite": "dpt"
     },
     {
-      "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
       "data": {
         "seen": {
           "data": "8A24",
@@ -4083,18 +3693,18 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 804,
+      "durationMs": 2659,
       "id": "dpt.dpt-9-001-30",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 9.001 -30",
       "status": "pass",
       "suite": "dpt"
     },
     {
-      "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
       "data": {
         "seen": {
           "data": "3753",
@@ -4103,18 +3713,18 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 810,
+      "durationMs": 2183,
       "id": "dpt.dpt-9-004-1200",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 9.004 1200",
       "status": "pass",
       "suite": "dpt"
     },
     {
-      "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
       "data": {
         "seen": {
           "data": "12345678",
@@ -4123,18 +3733,18 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 837,
+      "durationMs": 2061,
       "id": "dpt.dpt-12-001-305419896",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 12.001 305419896",
       "status": "pass",
       "suite": "dpt"
     },
     {
-      "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
       "data": {
         "seen": {
           "data": "FFFFFFFE",
@@ -4143,18 +3753,18 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 823,
+      "durationMs": 2173,
       "id": "dpt.dpt-13-001-2",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 13.001 -2",
       "status": "pass",
       "suite": "dpt"
     },
     {
-      "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
       "data": {
         "seen": {
           "data": "449A5000",
@@ -4163,18 +3773,18 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 792,
+      "durationMs": 3681,
       "id": "dpt.dpt-14-056-1234-5",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 14.056 1234.5",
       "status": "pass",
       "suite": "dpt"
     },
     {
-      "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
       "data": {
         "seen": {
           "data": "4B4E5820696E7465726F70000000",
@@ -4183,18 +3793,18 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 820,
+      "durationMs": 5918,
       "id": "dpt.dpt-16-000-knx-interop",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DPT 16.000 KNX interop",
       "status": "pass",
       "suite": "dpt"
     },
     {
-      "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
       "data": {
         "seen": {
           "data": "01",
@@ -4203,52 +3813,442 @@
           "source": "1.1.11"
         }
       },
-      "durationMs": 828,
+      "durationMs": 2646,
       "id": "v2.group-write-over-tcp-dpt-1-001",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
+      "scenario": "group write over TCP (DPT 1.001)",
+      "status": "pass",
+      "suite": "v2"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "data": {
+        "text": "21.5 \u00b0C",
+        "value": 21.5
+      },
+      "durationMs": 2269,
+      "id": "v2.group-read-over-tcp-dpt-9-001",
+      "observer": "xknx",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
+      "scenario": "group read over TCP (DPT 9.001)",
+      "status": "pass",
+      "suite": "v2"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "data": {
+        "data": "000000000000"
+      },
+      "durationMs": 1292,
+      "id": "v2.device-management-device-serial-number-m-propread",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
+      "scenario": "device management: device serial number (M_PropRead)",
+      "status": "pass",
+      "suite": "v2"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "durationMs": 0,
+      "error": "no busmonitor on the server",
+      "id": "v2.busmonitor-sees-a-write-l-busmon-ind-tp1-frame",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
+      "scenario": "busmonitor sees a write (L_Busmon.ind, TP1 frame)",
+      "status": "unsupported",
+      "suite": "v2"
+    },
+    {
+      "client": "cbsigma",
+      "clientVersion": "v0.2.1",
+      "data": {
+        "address": "1.1.0",
+        "endpoint": "172.21.0.2:3671",
+        "name": "knx-interop"
+      },
+      "durationMs": 3580,
+      "id": "tunnel.discover-multicast-search",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
+      "scenario": "discover (multicast search)",
+      "status": "pass",
+      "suite": "tunnel"
+    },
+    {
+      "client": "cbsigma",
+      "clientVersion": "v0.2.1",
+      "data": {
+        "address": "1.1.0",
+        "name": "knx-interop",
+        "services": {
+          "Core": 2,
+          "DeviceManagement": 2,
+          "Tunnelling": 2
+        }
+      },
+      "durationMs": 548,
+      "id": "tunnel.describe",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
+      "scenario": "describe",
+      "status": "pass",
+      "suite": "tunnel"
+    },
+    {
+      "client": "cbsigma",
+      "clientVersion": "v0.2.1",
+      "data": {
+        "address": "1.1.10",
+        "channel": 2
+      },
+      "durationMs": 605,
+      "id": "tunnel.connect-and-disconnect",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
+      "scenario": "connect and disconnect",
+      "status": "pass",
+      "suite": "tunnel"
+    },
+    {
+      "client": "cbsigma",
+      "clientVersion": "v0.2.1",
+      "data": {
+        "seen": {
+          "data": "01",
+          "group": "1/0/1",
+          "service": "write",
+          "source": "1.1.11"
+        }
+      },
+      "durationMs": 1767,
+      "id": "tunnel.group-write-dpt-1-001",
+      "observer": "xknx",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
+      "scenario": "group write (DPT 1.001)",
+      "status": "pass",
+      "suite": "tunnel"
+    },
+    {
+      "client": "cbsigma",
+      "clientVersion": "v0.2.1",
+      "data": {
+        "data": "0C33",
+        "source": "1.1.10",
+        "value": 21.5
+      },
+      "durationMs": 2138,
+      "id": "tunnel.group-read-response-dpt-9-001",
+      "observer": "xknx",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
+      "scenario": "group read/response (DPT 9.001)",
+      "status": "pass",
+      "suite": "tunnel"
+    },
+    {
+      "client": "cbsigma",
+      "clientVersion": "v0.2.1",
+      "data": {
+        "seen": {
+          "data": "01",
+          "group": "1/1/1",
+          "service": "write",
+          "source": "1.1.11"
+        }
+      },
+      "durationMs": 2501,
+      "id": "dpt.dpt-1-001-on",
+      "observer": "xknx",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
+      "scenario": "DPT 1.001 on",
+      "status": "pass",
+      "suite": "dpt"
+    },
+    {
+      "client": "cbsigma",
+      "clientVersion": "v0.2.1",
+      "data": {
+        "seen": {
+          "data": "00",
+          "group": "1/1/1",
+          "service": "write",
+          "source": "1.1.11"
+        }
+      },
+      "durationMs": 1815,
+      "id": "dpt.dpt-1-001-off",
+      "observer": "xknx",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
+      "scenario": "DPT 1.001 off",
+      "status": "pass",
+      "suite": "dpt"
+    },
+    {
+      "client": "cbsigma",
+      "clientVersion": "v0.2.1",
+      "data": {
+        "seen": {
+          "data": "FF",
+          "group": "1/1/2",
+          "service": "write",
+          "source": "1.1.11"
+        }
+      },
+      "durationMs": 1516,
+      "id": "dpt.dpt-5-001-100",
+      "observer": "xknx",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
+      "scenario": "DPT 5.001 100",
+      "status": "pass",
+      "suite": "dpt"
+    },
+    {
+      "client": "cbsigma",
+      "clientVersion": "v0.2.1",
+      "data": {
+        "seen": {
+          "data": "C8",
+          "group": "1/1/3",
+          "service": "write",
+          "source": "1.1.11"
+        }
+      },
+      "durationMs": 1686,
+      "id": "dpt.dpt-5-010-200",
+      "observer": "xknx",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
+      "scenario": "DPT 5.010 200",
+      "status": "pass",
+      "suite": "dpt"
+    },
+    {
+      "client": "cbsigma",
+      "clientVersion": "v0.2.1",
+      "data": {
+        "seen": {
+          "data": "1234",
+          "group": "1/1/4",
+          "service": "write",
+          "source": "1.1.11"
+        }
+      },
+      "durationMs": 1696,
+      "id": "dpt.dpt-7-001-4660",
+      "observer": "xknx",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
+      "scenario": "DPT 7.001 4660",
+      "status": "pass",
+      "suite": "dpt"
+    },
+    {
+      "client": "cbsigma",
+      "clientVersion": "v0.2.1",
+      "data": {
+        "seen": {
+          "data": "0C33",
+          "group": "1/1/5",
+          "service": "write",
+          "source": "1.1.11"
+        }
+      },
+      "durationMs": 2388,
+      "id": "dpt.dpt-9-001-21-5",
+      "observer": "xknx",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
+      "scenario": "DPT 9.001 21.5",
+      "status": "pass",
+      "suite": "dpt"
+    },
+    {
+      "client": "cbsigma",
+      "clientVersion": "v0.2.1",
+      "data": {
+        "seen": {
+          "data": "8A24",
+          "group": "1/1/5",
+          "service": "write",
+          "source": "1.1.11"
+        }
+      },
+      "durationMs": 2004,
+      "id": "dpt.dpt-9-001-30",
+      "observer": "xknx",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
+      "scenario": "DPT 9.001 -30",
+      "status": "pass",
+      "suite": "dpt"
+    },
+    {
+      "client": "cbsigma",
+      "clientVersion": "v0.2.1",
+      "data": {
+        "seen": {
+          "data": "3753",
+          "group": "1/1/6",
+          "service": "write",
+          "source": "1.1.11"
+        }
+      },
+      "durationMs": 1471,
+      "id": "dpt.dpt-9-004-1200",
+      "observer": "xknx",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
+      "scenario": "DPT 9.004 1200",
+      "status": "pass",
+      "suite": "dpt"
+    },
+    {
+      "client": "cbsigma",
+      "clientVersion": "v0.2.1",
+      "data": {
+        "seen": {
+          "data": "12345678",
+          "group": "1/1/7",
+          "service": "write",
+          "source": "1.1.11"
+        }
+      },
+      "durationMs": 1394,
+      "id": "dpt.dpt-12-001-305419896",
+      "observer": "xknx",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
+      "scenario": "DPT 12.001 305419896",
+      "status": "pass",
+      "suite": "dpt"
+    },
+    {
+      "client": "cbsigma",
+      "clientVersion": "v0.2.1",
+      "data": {
+        "seen": {
+          "data": "FFFFFFFE",
+          "group": "1/1/8",
+          "service": "write",
+          "source": "1.1.11"
+        }
+      },
+      "durationMs": 1425,
+      "id": "dpt.dpt-13-001-2",
+      "observer": "xknx",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
+      "scenario": "DPT 13.001 -2",
+      "status": "pass",
+      "suite": "dpt"
+    },
+    {
+      "client": "cbsigma",
+      "clientVersion": "v0.2.1",
+      "data": {
+        "seen": {
+          "data": "449A5000",
+          "group": "1/1/9",
+          "service": "write",
+          "source": "1.1.11"
+        }
+      },
+      "durationMs": 1551,
+      "id": "dpt.dpt-14-056-1234-5",
+      "observer": "xknx",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
+      "scenario": "DPT 14.056 1234.5",
+      "status": "pass",
+      "suite": "dpt"
+    },
+    {
+      "client": "cbsigma",
+      "clientVersion": "v0.2.1",
+      "data": {
+        "seen": {
+          "data": "4B4E5820696E7465726F70000000",
+          "group": "1/1/10",
+          "service": "write",
+          "source": "1.1.11"
+        }
+      },
+      "durationMs": 1390,
+      "id": "dpt.dpt-16-000-knx-interop",
+      "observer": "xknx",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
+      "scenario": "DPT 16.000 KNX interop",
+      "status": "pass",
+      "suite": "dpt"
+    },
+    {
+      "client": "cbsigma",
+      "clientVersion": "v0.2.1",
+      "data": {
+        "seen": {
+          "data": "01",
+          "group": "1/0/1",
+          "service": "write",
+          "source": "1.1.11"
+        }
+      },
+      "durationMs": 1348,
+      "id": "v2.group-write-over-tcp-dpt-1-001",
+      "observer": "xknx",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
       "scenario": "group write over TCP (DPT 1.001)",
       "status": "pass",
       "suite": "v2"
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "data": {
         "data": "0C33",
         "source": "1.1.10",
         "value": 21.5
       },
-      "durationMs": 1144,
+      "durationMs": 1670,
       "id": "v2.group-read-over-tcp-dpt-9-001",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "group read over TCP (DPT 9.001)",
       "status": "pass",
       "suite": "v2"
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "durationMs": 0,
       "error": "no device management on the client",
       "id": "v2.device-management-device-serial-number-m-propread",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "device management: device serial number (M_PropRead)",
       "status": "unsupported",
       "suite": "v2"
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "durationMs": 0,
       "error": "no busmonitor on the server",
       "id": "v2.busmonitor-sees-a-write-l-busmon-ind-tp1-frame",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "busmonitor sees a write (L_Busmon.ind, TP1 frame)",
       "status": "unsupported",
       "suite": "v2"
@@ -4263,7 +4263,7 @@
       "durationMs": 0,
       "id": "negative.heartbeat-on-an-open-channel-to-e-no-error",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "heartbeat on an open channel \u2192 E_NO_ERROR",
       "status": "pass",
       "suite": "negative"
@@ -4278,7 +4278,7 @@
       "durationMs": 0,
       "id": "negative.tunnelling-request-sequence-0-acknowledged",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "TUNNELLING_REQUEST sequence 0 acknowledged",
       "status": "pass",
       "suite": "negative"
@@ -4293,7 +4293,7 @@
       "durationMs": 0,
       "id": "negative.repeated-sequence-0-acknowledged-again-duplicate",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "repeated sequence 0 acknowledged again (duplicate)",
       "status": "pass",
       "suite": "negative"
@@ -4308,7 +4308,7 @@
       "durationMs": 0,
       "id": "negative.out-of-order-sequence-5-not-acknowledged",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "out-of-order sequence 5 not acknowledged",
       "status": "pass",
       "suite": "negative"
@@ -4323,7 +4323,7 @@
       "durationMs": 0,
       "id": "negative.sequence-numbers-roll-over-255-to-0",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "sequence numbers roll over 255 \u2192 0",
       "status": "pass",
       "suite": "negative"
@@ -4338,7 +4338,7 @@
       "durationMs": 0,
       "id": "negative.disconnect-request-to-e-no-error",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "DISCONNECT_REQUEST \u2192 E_NO_ERROR",
       "status": "pass",
       "suite": "negative"
@@ -4353,7 +4353,7 @@
       "durationMs": 0,
       "id": "negative.heartbeat-after-disconnect-to-e-connection-id",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "heartbeat after disconnect \u2192 E_CONNECTION_ID",
       "status": "pass",
       "suite": "negative"
@@ -4368,7 +4368,7 @@
       "durationMs": 0,
       "id": "negative.survives-header-length-7",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "survives header length 7",
       "status": "pass",
       "suite": "negative"
@@ -4383,7 +4383,7 @@
       "durationMs": 0,
       "id": "negative.survives-protocol-version-0x20",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "survives protocol version 0x20",
       "status": "pass",
       "suite": "negative"
@@ -4398,7 +4398,7 @@
       "durationMs": 0,
       "id": "negative.survives-total-length-longer-than-the-datagram",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "survives total length longer than the datagram",
       "status": "pass",
       "suite": "negative"
@@ -4413,7 +4413,7 @@
       "durationMs": 0,
       "id": "negative.survives-total-length-shorter-than-the-datagram",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "survives total length shorter than the datagram",
       "status": "pass",
       "suite": "negative"
@@ -4426,10 +4426,10 @@
         "kind": "required"
       },
       "durationMs": 0,
-      "error": "calimero-server 3.0-M1 stops answering for about 10 s after a 3-octet datagram: its log shows the control endpoint coming up again (\"control endpoint ... is up and running\"); cause: an uncaught KNXIllegalArgumentException (\"negative length of message body\") in UdpServiceLooper closes the control endpoint; fixed upstream after 3.0-M2 by calimero-server d276d8a8 (2026-09-14), not in a release or image yet (observed: no DESCRIPTION_RESPONSE for 10 s, then the server answered again)",
+      "error": "calimero-server 3.0-M2 stops answering for about 10 s after a 3-octet datagram: its log shows the control endpoint coming up again (\"control endpoint ... is up and running\"); cause: an uncaught KNXIllegalArgumentException (\"negative length of message body\") in UdpServiceLooper closes the control endpoint; fixed upstream after 3.0-M2 by calimero-server d276d8a8 (2026-09-14), not in a release or image yet (observed: no DESCRIPTION_RESPONSE for 10 s, then the server answered again)",
       "id": "negative.survives-truncated-header",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "survives truncated header",
       "status": "known-difference",
       "suite": "negative",
@@ -4445,7 +4445,7 @@
       "durationMs": 0,
       "id": "negative.survives-unknown-service-type-0x0f00",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "survives unknown service type 0x0F00",
       "status": "pass",
       "suite": "negative"
@@ -4460,7 +4460,7 @@
       "durationMs": 0,
       "id": "negative.survives-hpai-of-length-7",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "survives HPAI of length 7",
       "status": "pass",
       "suite": "negative"
@@ -4475,7 +4475,7 @@
       "durationMs": 0,
       "id": "negative.survives-2000-octet-datagram",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "survives 2000-octet datagram",
       "status": "pass",
       "suite": "negative"
@@ -4490,7 +4490,7 @@
       "durationMs": 0,
       "id": "negative.survives-empty-connect-request",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "survives empty CONNECT_REQUEST",
       "status": "pass",
       "suite": "negative"
@@ -4503,10 +4503,10 @@
         "kind": "required"
       },
       "durationMs": 0,
-      "error": "calimero-server 3.0-M1 stops answering for about 10 s after a CONNECT_REQUEST whose CRI has length 0, the same uncaught exception as after a truncated header; fixed upstream by d276d8a8 (observed: no DESCRIPTION_RESPONSE for 10 s, then the server answered again)",
+      "error": "calimero-server 3.0-M2 stops answering for about 10 s after a CONNECT_REQUEST whose CRI has length 0, the same uncaught exception as after a truncated header; fixed upstream by d276d8a8 (observed: no DESCRIPTION_RESPONSE for 10 s, then the server answered again)",
       "id": "negative.survives-cri-length-0",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "survives CRI length 0",
       "status": "known-difference",
       "suite": "negative",
@@ -4522,7 +4522,7 @@
       "durationMs": 0,
       "id": "negative.connectionstate-request-of-an-unknown-channel-to-e-connection-id",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "CONNECTIONSTATE_REQUEST of an unknown channel \u2192 E_CONNECTION_ID",
       "status": "pass",
       "suite": "negative"
@@ -4537,7 +4537,7 @@
       "durationMs": 0,
       "id": "negative.unsupported-connection-type-to-e-connection-type",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "unsupported connection type \u2192 E_CONNECTION_TYPE",
       "status": "pass",
       "suite": "negative"
@@ -4552,7 +4552,7 @@
       "durationMs": 0,
       "id": "negative.raw-tunnelling-layer-to-refused",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "raw tunnelling layer \u2192 refused",
       "status": "pass",
       "suite": "negative"
@@ -4567,7 +4567,7 @@
       "durationMs": 0,
       "id": "negative.tcp-hpai-over-udp-to-refused",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "TCP HPAI over UDP \u2192 refused",
       "status": "pass",
       "suite": "negative"
@@ -4582,7 +4582,7 @@
       "durationMs": 0,
       "id": "negative.heartbeat-right-after-the-malformed-datagrams",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "heartbeat right after the malformed datagrams",
       "status": "pass",
       "suite": "negative"
@@ -4597,7 +4597,7 @@
       "durationMs": 0,
       "id": "negative.channel-exhaustion-to-e-no-more-connections",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "channel exhaustion \u2192 E_NO_MORE_CONNECTIONS",
       "status": "pass",
       "suite": "negative"
@@ -4612,7 +4612,7 @@
       "durationMs": 0,
       "id": "negative.still-serving-after-the-tests",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "still serving after the tests",
       "status": "pass",
       "suite": "negative"
@@ -4620,10 +4620,10 @@
     {
       "client": "xknx",
       "clientVersion": "4.1.1",
-      "durationMs": 1207,
+      "durationMs": 1698,
       "id": "routing.routing-write-multicast",
       "peer": "knxultimate",
-      "peerVersion": "6.3.2",
+      "peerVersion": "6.4.4",
       "scenario": "routing write (multicast)",
       "status": "pass",
       "suite": "routing"
@@ -4631,18 +4631,7 @@
     {
       "client": "xknx",
       "clientVersion": "4.1.1",
-      "durationMs": 4143,
-      "id": "routing.routing-write-multicast",
-      "peer": "calimero-tools",
-      "peerVersion": "3.0-M1",
-      "scenario": "routing write (multicast)",
-      "status": "pass",
-      "suite": "routing"
-    },
-    {
-      "client": "xknx",
-      "clientVersion": "4.1.1",
-      "durationMs": 2539,
+      "durationMs": 2930,
       "id": "routing.routing-write-multicast",
       "peer": "knxd",
       "peerVersion": "0.14.73",
@@ -4653,18 +4642,29 @@
     {
       "client": "xknx",
       "clientVersion": "4.1.1",
-      "durationMs": 1112,
+      "durationMs": 4639,
+      "id": "routing.routing-write-multicast",
+      "peer": "calimero-tools",
+      "peerVersion": "3.0-M2",
+      "scenario": "routing write (multicast)",
+      "status": "pass",
+      "suite": "routing"
+    },
+    {
+      "client": "xknx",
+      "clientVersion": "4.1.1",
+      "durationMs": 1487,
       "id": "routing.routing-write-multicast",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "routing write (multicast)",
       "status": "pass",
       "suite": "routing"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
-      "durationMs": 2271,
+      "clientVersion": "6.4.4",
+      "durationMs": 1708,
       "id": "routing.routing-write-multicast",
       "peer": "xknx",
       "peerVersion": "4.1.1",
@@ -4674,19 +4674,8 @@
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
-      "durationMs": 5089,
-      "id": "routing.routing-write-multicast",
-      "peer": "calimero-tools",
-      "peerVersion": "3.0-M1",
-      "scenario": "routing write (multicast)",
-      "status": "pass",
-      "suite": "routing"
-    },
-    {
-      "client": "knxultimate",
-      "clientVersion": "6.3.2",
-      "durationMs": 3591,
+      "clientVersion": "6.4.4",
+      "durationMs": 2789,
       "id": "routing.routing-write-multicast",
       "peer": "knxd",
       "peerVersion": "0.14.73",
@@ -4696,19 +4685,74 @@
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
-      "durationMs": 2075,
+      "clientVersion": "6.4.4",
+      "durationMs": 4583,
+      "id": "routing.routing-write-multicast",
+      "peer": "calimero-tools",
+      "peerVersion": "3.0-M2",
+      "scenario": "routing write (multicast)",
+      "status": "pass",
+      "suite": "routing"
+    },
+    {
+      "client": "knxultimate",
+      "clientVersion": "6.4.4",
+      "durationMs": 1517,
       "id": "routing.routing-write-multicast",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
+      "scenario": "routing write (multicast)",
+      "status": "pass",
+      "suite": "routing"
+    },
+    {
+      "client": "knxd",
+      "clientVersion": "0.14.73",
+      "durationMs": 2808,
+      "id": "routing.routing-write-multicast",
+      "peer": "xknx",
+      "peerVersion": "4.1.1",
+      "scenario": "routing write (multicast)",
+      "status": "pass",
+      "suite": "routing"
+    },
+    {
+      "client": "knxd",
+      "clientVersion": "0.14.73",
+      "durationMs": 2833,
+      "id": "routing.routing-write-multicast",
+      "peer": "knxultimate",
+      "peerVersion": "6.4.4",
+      "scenario": "routing write (multicast)",
+      "status": "pass",
+      "suite": "routing"
+    },
+    {
+      "client": "knxd",
+      "clientVersion": "0.14.73",
+      "durationMs": 5604,
+      "id": "routing.routing-write-multicast",
+      "peer": "calimero-tools",
+      "peerVersion": "3.0-M2",
+      "scenario": "routing write (multicast)",
+      "status": "pass",
+      "suite": "routing"
+    },
+    {
+      "client": "knxd",
+      "clientVersion": "0.14.73",
+      "durationMs": 2735,
+      "id": "routing.routing-write-multicast",
+      "peer": "cbsigma",
+      "peerVersion": "v0.2.1",
       "scenario": "routing write (multicast)",
       "status": "pass",
       "suite": "routing"
     },
     {
       "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 1120,
+      "clientVersion": "3.0-M2",
+      "durationMs": 1945,
       "id": "routing.routing-write-multicast",
       "peer": "xknx",
       "peerVersion": "4.1.1",
@@ -4718,19 +4762,19 @@
     },
     {
       "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 1315,
+      "clientVersion": "3.0-M2",
+      "durationMs": 1990,
       "id": "routing.routing-write-multicast",
       "peer": "knxultimate",
-      "peerVersion": "6.3.2",
+      "peerVersion": "6.4.4",
       "scenario": "routing write (multicast)",
       "status": "pass",
       "suite": "routing"
     },
     {
       "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 2346,
+      "clientVersion": "3.0-M2",
+      "durationMs": 3208,
       "id": "routing.routing-write-multicast",
       "peer": "knxd",
       "peerVersion": "0.14.73",
@@ -4740,63 +4784,19 @@
     },
     {
       "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 898,
+      "clientVersion": "3.0-M2",
+      "durationMs": 1749,
       "id": "routing.routing-write-multicast",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
-      "scenario": "routing write (multicast)",
-      "status": "pass",
-      "suite": "routing"
-    },
-    {
-      "client": "knxd",
-      "clientVersion": "0.14.73",
-      "durationMs": 2450,
-      "id": "routing.routing-write-multicast",
-      "peer": "xknx",
-      "peerVersion": "4.1.1",
-      "scenario": "routing write (multicast)",
-      "status": "pass",
-      "suite": "routing"
-    },
-    {
-      "client": "knxd",
-      "clientVersion": "0.14.73",
-      "durationMs": 2358,
-      "id": "routing.routing-write-multicast",
-      "peer": "knxultimate",
-      "peerVersion": "6.3.2",
-      "scenario": "routing write (multicast)",
-      "status": "pass",
-      "suite": "routing"
-    },
-    {
-      "client": "knxd",
-      "clientVersion": "0.14.73",
-      "durationMs": 5277,
-      "id": "routing.routing-write-multicast",
-      "peer": "calimero-tools",
-      "peerVersion": "3.0-M1",
-      "scenario": "routing write (multicast)",
-      "status": "pass",
-      "suite": "routing"
-    },
-    {
-      "client": "knxd",
-      "clientVersion": "0.14.73",
-      "durationMs": 2302,
-      "id": "routing.routing-write-multicast",
-      "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "routing write (multicast)",
       "status": "pass",
       "suite": "routing"
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
-      "durationMs": 1000,
+      "clientVersion": "v0.2.1",
+      "durationMs": 1455,
       "id": "routing.routing-write-multicast",
       "peer": "xknx",
       "peerVersion": "4.1.1",
@@ -4806,33 +4806,33 @@
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
-      "durationMs": 1035,
+      "clientVersion": "v0.2.1",
+      "durationMs": 1644,
       "id": "routing.routing-write-multicast",
       "peer": "knxultimate",
-      "peerVersion": "6.3.2",
+      "peerVersion": "6.4.4",
       "scenario": "routing write (multicast)",
       "status": "pass",
       "suite": "routing"
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
-      "durationMs": 3953,
-      "id": "routing.routing-write-multicast",
-      "peer": "calimero-tools",
-      "peerVersion": "3.0-M1",
-      "scenario": "routing write (multicast)",
-      "status": "pass",
-      "suite": "routing"
-    },
-    {
-      "client": "cbsigma",
-      "clientVersion": "v0.2.0",
-      "durationMs": 2281,
+      "clientVersion": "v0.2.1",
+      "durationMs": 2692,
       "id": "routing.routing-write-multicast",
       "peer": "knxd",
       "peerVersion": "0.14.73",
+      "scenario": "routing write (multicast)",
+      "status": "pass",
+      "suite": "routing"
+    },
+    {
+      "client": "cbsigma",
+      "clientVersion": "v0.2.1",
+      "durationMs": 4443,
+      "id": "routing.routing-write-multicast",
+      "peer": "calimero-tools",
+      "peerVersion": "3.0-M2",
       "scenario": "routing write (multicast)",
       "status": "pass",
       "suite": "routing"
@@ -4855,7 +4855,7 @@
       "error": "no secure sessions over UDP on the client",
       "id": "secure.secure-session-over-udp-user-2",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure session over UDP (user 2)",
       "status": "unsupported",
       "suite": "secure"
@@ -4867,7 +4867,7 @@
       "error": "no secure sessions over UDP on the client",
       "id": "secure.secure-group-write-over-udp-dpt-1-001",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure group write over UDP (DPT 1.001)",
       "status": "unsupported",
       "suite": "secure"
@@ -4879,7 +4879,7 @@
       "error": "no secure sessions over UDP on the client",
       "id": "secure.secure-group-read-response-over-udp-dpt-9-001",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure group read/response over UDP (DPT 9.001)",
       "status": "unsupported",
       "suite": "secure"
@@ -4891,19 +4891,19 @@
       "error": "no device management on the client",
       "id": "secure.secure-device-management-serial-number-user-1",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure device management: serial number (user 1)",
       "status": "unsupported",
       "suite": "secure"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "durationMs": 0,
       "error": "no KNX IP Secure client",
       "id": "secure.secure-tunnelling",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure tunnelling",
       "status": "unsupported",
       "suite": "secure"
@@ -4915,55 +4915,55 @@
       "error": "no KNX IP Secure client",
       "id": "secure.secure-tunnelling",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure tunnelling",
       "status": "unsupported",
       "suite": "secure"
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "durationMs": 0,
       "error": "no secure sessions over UDP on the client",
       "id": "secure.secure-session-over-udp-user-2",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure session over UDP (user 2)",
       "status": "unsupported",
       "suite": "secure"
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "durationMs": 0,
       "error": "no secure sessions over UDP on the client",
       "id": "secure.secure-group-write-over-udp-dpt-1-001",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure group write over UDP (DPT 1.001)",
       "status": "unsupported",
       "suite": "secure"
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "durationMs": 0,
       "error": "no secure sessions over UDP on the client",
       "id": "secure.secure-group-read-response-over-udp-dpt-9-001",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure group read/response over UDP (DPT 9.001)",
       "status": "unsupported",
       "suite": "secure"
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "durationMs": 0,
       "error": "no device management on the client",
       "id": "secure.secure-device-management-serial-number-user-1",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure device management: serial number (user 1)",
       "status": "unsupported",
       "suite": "secure"
@@ -4975,10 +4975,10 @@
         "address": "1.1.10",
         "channel": 1
       },
-      "durationMs": 441,
+      "durationMs": 888,
       "id": "secure.secure-session-connect-user-2-bound-address",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure session connect (user 2, bound address)",
       "status": "pass",
       "suite": "secure"
@@ -4994,11 +4994,11 @@
           "source": "1.1.10"
         }
       },
-      "durationMs": 2539,
+      "durationMs": 3472,
       "id": "secure.secure-tunnel-group-write-dpt-1-001",
       "observer": "calimero-tools",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure tunnel group write (DPT 1.001)",
       "status": "pass",
       "suite": "secure"
@@ -5010,7 +5010,7 @@
       "error": "no responder for this client among the adapters",
       "id": "secure.secure-tunnel-group-read-response-dpt-9-001",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure tunnel group read/response (DPT 9.001)",
       "status": "unsupported",
       "suite": "secure"
@@ -5026,33 +5026,33 @@
           "source": "1.1.10"
         }
       },
-      "durationMs": 2545,
+      "durationMs": 3440,
       "id": "secure.data-secure-group-write-through-a-secure-tunnel-dpt-9-001",
       "observer": "calimero-tools",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "Data Secure group write through a secure tunnel (DPT 9.001)",
       "status": "pass",
       "suite": "secure"
     },
     {
       "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
+      "clientVersion": "3.0-M2",
       "data": {
         "address": "1.1.10",
         "channel": 1
       },
-      "durationMs": 6592,
+      "durationMs": 7410,
       "id": "secure.secure-session-connect-user-2-bound-address",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure session connect (user 2, bound address)",
       "status": "pass",
       "suite": "secure"
     },
     {
       "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
+      "clientVersion": "3.0-M2",
       "data": {
         "seen": {
           "data": "01",
@@ -5061,40 +5061,40 @@
           "source": "1.1.10"
         }
       },
-      "durationMs": 2273,
+      "durationMs": 3252,
       "id": "secure.secure-tunnel-group-write-dpt-1-001",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure tunnel group write (DPT 1.001)",
       "status": "pass",
       "suite": "secure"
     },
     {
       "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
+      "clientVersion": "3.0-M2",
       "data": {
         "text": "21.5 \u00b0C",
         "value": 21.5
       },
-      "durationMs": 2552,
+      "durationMs": 3167,
       "id": "secure.secure-tunnel-group-read-response-dpt-9-001",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure tunnel group read/response (DPT 9.001)",
       "status": "pass",
       "suite": "secure"
     },
     {
       "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 15493,
-      "error": "calimero-tools 3.0-M1 send Data Secure group telegrams only through a surrogate device (S-A_Sync and group object diagnostics with the surrogate's tool key) and require every sender of the group in the keyring to be such a device; the profile's tunnel groups list the tunnel addresses as senders, and no surrogate is on the tunnel. Through secure routing, with a system under test as the surrogate (capability surrogate), it works (secure routing scenarios). (observed: 13:01:21.197 [ERROR  ] io.calimero.tools.ProcComm: completed with error io.calimero.secure.KnxSecureException: no device toolkey for 1.1.10)",
+      "clientVersion": "3.0-M2",
+      "durationMs": 15731,
+      "error": "calimero-tools 3.0-M2 send Data Secure group telegrams only through a surrogate device (S-A_Sync and group object diagnostics with the surrogate's tool key) and require every sender of the group in the keyring to be such a device; the profile's tunnel groups list the tunnel addresses as senders, and no surrogate is on the tunnel. Through secure routing, with a system under test as the surrogate (capability surrogate), it works (secure routing scenarios). (observed: 12:40:33.884 [ERROR  ] io.calimero.tools.ProcComm: completed with error io.calimero.secure.KnxSecureException: no device toolkey for 1.1.10)",
       "id": "secure.data-secure-group-write-through-a-secure-tunnel-dpt-9-001",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "Data Secure group write through a secure tunnel (DPT 9.001)",
       "status": "known-difference",
       "suite": "secure",
@@ -5102,22 +5102,22 @@
     },
     {
       "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
+      "clientVersion": "3.0-M2",
       "data": {
         "address": "1.1.10",
         "channel": 1
       },
-      "durationMs": 6585,
+      "durationMs": 7460,
       "id": "secure.secure-session-over-udp-user-2",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure session over UDP (user 2)",
       "status": "pass",
       "suite": "secure"
     },
     {
       "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
+      "clientVersion": "3.0-M2",
       "data": {
         "seen": {
           "data": "01",
@@ -5126,63 +5126,63 @@
           "source": "1.1.10"
         }
       },
-      "durationMs": 2259,
+      "durationMs": 3335,
       "id": "secure.secure-group-write-over-udp-dpt-1-001",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure group write over UDP (DPT 1.001)",
       "status": "pass",
       "suite": "secure"
     },
     {
       "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
+      "clientVersion": "3.0-M2",
       "data": {
         "text": "21.5 \u00b0C",
         "value": 21.5
       },
-      "durationMs": 2540,
+      "durationMs": 3442,
       "id": "secure.secure-group-read-response-over-udp-dpt-9-001",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure group read/response over UDP (DPT 9.001)",
       "status": "pass",
       "suite": "secure"
     },
     {
       "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
+      "clientVersion": "3.0-M2",
       "data": {
         "data": "000000000000"
       },
-      "durationMs": 1558,
+      "durationMs": 2358,
       "id": "secure.secure-device-management-serial-number-user-1",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure device management: serial number (user 1)",
       "status": "pass",
       "suite": "secure"
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "data": {
         "address": "1.1.10",
         "channel": 1
       },
-      "durationMs": 267,
+      "durationMs": 504,
       "id": "secure.secure-session-connect-user-2-bound-address",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure session connect (user 2, bound address)",
       "status": "pass",
       "suite": "secure"
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "data": {
         "seen": {
           "data": "01",
@@ -5191,35 +5191,35 @@
           "source": "1.1.10"
         }
       },
-      "durationMs": 976,
+      "durationMs": 1417,
       "id": "secure.secure-tunnel-group-write-dpt-1-001",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure tunnel group write (DPT 1.001)",
       "status": "pass",
       "suite": "secure"
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "data": {
         "data": "0C33",
         "source": "1.1.11",
         "value": 21.5
       },
-      "durationMs": 1302,
+      "durationMs": 1755,
       "id": "secure.secure-tunnel-group-read-response-dpt-9-001",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure tunnel group read/response (DPT 9.001)",
       "status": "pass",
       "suite": "secure"
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "data": {
         "seen": {
           "data": "0C33",
@@ -5228,11 +5228,11 @@
           "source": "1.1.10"
         }
       },
-      "durationMs": 968,
+      "durationMs": 1439,
       "id": "secure.data-secure-group-write-through-a-secure-tunnel-dpt-9-001",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "Data Secure group write through a secure tunnel (DPT 9.001)",
       "status": "pass",
       "suite": "secure"
@@ -5240,17 +5240,17 @@
     {
       "client": "xknx",
       "clientVersion": "4.1.1",
-      "durationMs": 349,
+      "durationMs": 803,
       "id": "secure.plain-connection-refused-by-the-secure-server",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "plain connection refused by the secure server",
       "status": "pass",
       "suite": "secure"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "durationMs": 0,
       "error": "no KNX IP Secure routing",
       "id": "secure.secure-routing",
@@ -5273,10 +5273,10 @@
     {
       "client": "xknx",
       "clientVersion": "4.1.1",
-      "durationMs": 15169,
+      "durationMs": 15016,
       "id": "secure.secure-routing-write-dpt-1-001",
       "peer": "calimero-tools",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure routing write (DPT 1.001)",
       "status": "pass",
       "suite": "secure"
@@ -5284,10 +5284,10 @@
     {
       "client": "xknx",
       "clientVersion": "4.1.1",
-      "durationMs": 15234,
+      "durationMs": 15128,
       "id": "secure.data-secure-group-write-over-secure-routing-dpt-9-001",
       "peer": "calimero-tools",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "Data Secure group write over secure routing (DPT 9.001)",
       "status": "pass",
       "suite": "secure"
@@ -5295,10 +5295,10 @@
     {
       "client": "xknx",
       "clientVersion": "4.1.1",
-      "durationMs": 7850,
+      "durationMs": 8187,
       "id": "secure.secure-routing-write-dpt-1-001",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "secure routing write (DPT 1.001)",
       "status": "pass",
       "suite": "secure"
@@ -5306,18 +5306,18 @@
     {
       "client": "xknx",
       "clientVersion": "4.1.1",
-      "durationMs": 7883,
+      "durationMs": 8352,
       "id": "secure.data-secure-group-write-over-secure-routing-dpt-9-001",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "Data Secure group write over secure routing (DPT 9.001)",
       "status": "pass",
       "suite": "secure"
     },
     {
       "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 5481,
+      "clientVersion": "3.0-M2",
+      "durationMs": 6586,
       "id": "secure.secure-routing-write-dpt-1-001",
       "peer": "xknx",
       "peerVersion": "4.1.1",
@@ -5327,9 +5327,9 @@
     },
     {
       "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 23768,
-      "error": "calimero-tools 3.0-M1 send Data Secure group telegrams only through a surrogate device; xknx does not act as one, and the pairing has no surrogate on the network. Towards a system under test with the surrogate capability, it passes. (observed: 13:03:02.327 [ERROR  ] io.calimero.tools.ProcComm: completed with error io.calimero.secure.KnxSecureException: no device toolkey for 15.15.240)",
+      "clientVersion": "3.0-M2",
+      "durationMs": 24004,
+      "error": "calimero-tools 3.0-M2 send Data Secure group telegrams only through a surrogate device; xknx does not act as one, and the pairing has no surrogate on the network. Towards a system under test with the surrogate capability, it passes. (observed: 12:42:28.342 [ERROR  ] io.calimero.tools.ProcComm: completed with error io.calimero.secure.KnxSecureException: no device toolkey for 15.15.240)",
       "id": "secure.data-secure-group-write-over-secure-routing-dpt-9-001",
       "peer": "xknx",
       "peerVersion": "4.1.1",
@@ -5340,23 +5340,23 @@
     },
     {
       "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 5336,
+      "clientVersion": "3.0-M2",
+      "durationMs": 6063,
       "id": "secure.secure-routing-write-dpt-1-001",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "secure routing write (DPT 1.001)",
       "status": "pass",
       "suite": "secure"
     },
     {
       "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 23560,
-      "error": "calimero-tools 3.0-M1 send Data Secure group telegrams only through a surrogate device; cB-Sigma knx does not act as one (\"no device toolkey\"), as with xknx (calimero-tools-data-secure-routing). (observed: 13:03:31.309 [ERROR  ] io.calimero.tools.ProcComm: completed with error io.calimero.secure.KnxSecureException: no device toolkey for 15.15.240)",
+      "clientVersion": "3.0-M2",
+      "durationMs": 23686,
+      "error": "calimero-tools 3.0-M2 send Data Secure group telegrams only through a surrogate device; cB-Sigma knx does not act as one (\"no device toolkey\"), as with xknx (calimero-tools-data-secure-routing). (observed: 12:42:58.072 [ERROR  ] io.calimero.tools.ProcComm: completed with error io.calimero.secure.KnxSecureException: no device toolkey for 15.15.240)",
       "id": "secure.data-secure-group-write-over-secure-routing-dpt-9-001",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "Data Secure group write over secure routing (DPT 9.001)",
       "status": "known-difference",
       "suite": "secure",
@@ -5364,8 +5364,8 @@
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
-      "durationMs": 4516,
+      "clientVersion": "v0.2.1",
+      "durationMs": 4825,
       "id": "secure.secure-routing-write-dpt-1-001",
       "peer": "xknx",
       "peerVersion": "4.1.1",
@@ -5375,8 +5375,8 @@
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
-      "durationMs": 4478,
+      "clientVersion": "v0.2.1",
+      "durationMs": 4794,
       "id": "secure.data-secure-group-write-over-secure-routing-dpt-9-001",
       "peer": "xknx",
       "peerVersion": "4.1.1",
@@ -5386,22 +5386,22 @@
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
-      "durationMs": 12410,
+      "clientVersion": "v0.2.1",
+      "durationMs": 11600,
       "id": "secure.secure-routing-write-dpt-1-001",
       "peer": "calimero-tools",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure routing write (DPT 1.001)",
       "status": "pass",
       "suite": "secure"
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
-      "durationMs": 12493,
+      "clientVersion": "v0.2.1",
+      "durationMs": 11759,
       "id": "secure.data-secure-group-write-over-secure-routing-dpt-9-001",
       "peer": "calimero-tools",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "Data Secure group write over secure routing (DPT 9.001)",
       "status": "pass",
       "suite": "secure"
@@ -5420,47 +5420,47 @@
     {
       "client": "xknx",
       "clientVersion": "4.1.1",
-      "durationMs": 6142,
+      "durationMs": 6573,
       "id": "secure.secure-routing-into-the-server-seen-by-a-secure-tunnel",
       "observer": "calimero-tools",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure routing into the server, seen by a secure tunnel",
       "status": "pass",
       "suite": "secure"
     },
     {
       "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 2532,
+      "clientVersion": "3.0-M2",
+      "durationMs": 3154,
       "id": "secure.secure-routing-into-the-server-seen-by-a-secure-tunnel",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure routing into the server, seen by a secure tunnel",
       "status": "pass",
       "suite": "secure"
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
-      "durationMs": 1315,
+      "clientVersion": "v0.2.1",
+      "durationMs": 1770,
       "id": "secure.secure-routing-into-the-server-seen-by-a-secure-tunnel",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure routing into the server, seen by a secure tunnel",
       "status": "pass",
       "suite": "secure"
     },
     {
       "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 5696,
+      "clientVersion": "3.0-M2",
+      "durationMs": 6765,
       "id": "secure.secure-routing-out-of-the-server-from-a-secure-tunnel",
       "observer": "xknx",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure routing out of the server, from a secure tunnel",
       "status": "pass",
       "suite": "secure"
@@ -5468,11 +5468,11 @@
     {
       "client": "xknx",
       "clientVersion": "4.1.1",
-      "durationMs": 2664,
+      "durationMs": 3347,
       "id": "secure.secure-routing-out-of-the-server-from-a-secure-tunnel",
       "observer": "calimero-tools",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure routing out of the server, from a secure tunnel",
       "status": "pass",
       "suite": "secure"
@@ -5480,11 +5480,11 @@
     {
       "client": "xknx",
       "clientVersion": "4.1.1",
-      "durationMs": 1444,
+      "durationMs": 1946,
       "id": "secure.secure-routing-out-of-the-server-from-a-secure-tunnel",
       "observer": "cbsigma",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "secure routing out of the server, from a secure tunnel",
       "status": "pass",
       "suite": "secure"
@@ -5503,11 +5503,11 @@
     {
       "client": "xknx",
       "clientVersion": "4.1.1",
-      "durationMs": 339,
+      "durationMs": 734,
       "error": "xknx's management answers come only in transport connections",
       "id": "management.remote-property-read-friendly-name-a-propertyvalue-read",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "remote property read: friendly name (A_PropertyValue_Read)",
       "status": "unsupported",
       "suite": "management"
@@ -5519,10 +5519,10 @@
         "data": "6B6E782D696E7465726F70",
         "object": 8
       },
-      "durationMs": 485,
+      "durationMs": 896,
       "id": "management.remote-property-read-in-a-transport-connection",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "remote property read in a transport connection",
       "status": "pass",
       "suite": "management"
@@ -5534,10 +5534,10 @@
         "data": "746F6F6C",
         "object": 8
       },
-      "durationMs": 478,
+      "durationMs": 818,
       "id": "management.remote-property-write-then-read-back-a-propertyvalue-write",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "remote property write, then read back (A_PropertyValue_Write)",
       "status": "pass",
       "suite": "management"
@@ -5549,7 +5549,7 @@
       "error": "no tool key access on the server",
       "id": "management.tool-access-read-s-a-sync-then-s-a-data-tool-key",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "tool access read: S-A_Sync, then S-A_Data (tool key)",
       "status": "unsupported",
       "suite": "management"
@@ -5561,7 +5561,7 @@
       "error": "no tool key access on the server",
       "id": "management.tool-access-read-in-a-transport-connection",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "tool access read in a transport connection",
       "status": "unsupported",
       "suite": "management"
@@ -5573,7 +5573,7 @@
       "error": "no tool key access on the server",
       "id": "management.tool-access-write-s-a-data-tool-key",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "tool access write (S-A_Data, tool key)",
       "status": "unsupported",
       "suite": "management"
@@ -5585,113 +5585,20 @@
       "error": "no tool key access on the server",
       "id": "management.plain-management-refused-by-a-secured-device",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "plain management refused by a secured device",
       "status": "unsupported",
       "suite": "management"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "durationMs": 0,
       "error": "no remote device management on the client",
       "id": "management.remote-property-services",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "remote property services",
-      "status": "unsupported",
-      "suite": "management"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "data": "6B6E782D696E7465726F70",
-        "object": 8
-      },
-      "durationMs": 1102,
-      "id": "management.remote-property-read-friendly-name-a-propertyvalue-read",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "remote property read: friendly name (A_PropertyValue_Read)",
-      "status": "pass",
-      "suite": "management"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "data": "6B6E782D696E7465726F70",
-        "object": 8
-      },
-      "durationMs": 1095,
-      "id": "management.remote-property-read-in-a-transport-connection",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "remote property read in a transport connection",
-      "status": "pass",
-      "suite": "management"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "data": "746F6F6C",
-        "object": 8
-      },
-      "durationMs": 1369,
-      "id": "management.remote-property-write-then-read-back-a-propertyvalue-write",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "remote property write, then read back (A_PropertyValue_Write)",
-      "status": "pass",
-      "suite": "management"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 0,
-      "error": "no tool key access on the server",
-      "id": "management.tool-access-read-s-a-sync-then-s-a-data-tool-key",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "tool access read: S-A_Sync, then S-A_Data (tool key)",
-      "status": "unsupported",
-      "suite": "management"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 0,
-      "error": "no tool key access on the server",
-      "id": "management.tool-access-read-in-a-transport-connection",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "tool access read in a transport connection",
-      "status": "unsupported",
-      "suite": "management"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 0,
-      "error": "no tool key access on the server",
-      "id": "management.tool-access-write-s-a-data-tool-key",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "tool access write (S-A_Data, tool key)",
-      "status": "unsupported",
-      "suite": "management"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 0,
-      "error": "no tool key access on the server",
-      "id": "management.plain-management-refused-by-a-secured-device",
-      "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
-      "scenario": "plain management refused by a secured device",
       "status": "unsupported",
       "suite": "management"
     },
@@ -5702,19 +5609,112 @@
       "error": "no remote device management on the client",
       "id": "management.remote-property-services",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "remote property services",
       "status": "unsupported",
       "suite": "management"
     },
     {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "data": {
+        "data": "6B6E782D696E7465726F70",
+        "object": 8
+      },
+      "durationMs": 3017,
+      "id": "management.remote-property-read-friendly-name-a-propertyvalue-read",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
+      "scenario": "remote property read: friendly name (A_PropertyValue_Read)",
+      "status": "pass",
+      "suite": "management"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "data": {
+        "data": "6B6E782D696E7465726F70",
+        "object": 8
+      },
+      "durationMs": 3180,
+      "id": "management.remote-property-read-in-a-transport-connection",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
+      "scenario": "remote property read in a transport connection",
+      "status": "pass",
+      "suite": "management"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "data": {
+        "data": "746F6F6C",
+        "object": 8
+      },
+      "durationMs": 3438,
+      "id": "management.remote-property-write-then-read-back-a-propertyvalue-write",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
+      "scenario": "remote property write, then read back (A_PropertyValue_Write)",
+      "status": "pass",
+      "suite": "management"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "durationMs": 0,
+      "error": "no tool key access on the server",
+      "id": "management.tool-access-read-s-a-sync-then-s-a-data-tool-key",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
+      "scenario": "tool access read: S-A_Sync, then S-A_Data (tool key)",
+      "status": "unsupported",
+      "suite": "management"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "durationMs": 0,
+      "error": "no tool key access on the server",
+      "id": "management.tool-access-read-in-a-transport-connection",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
+      "scenario": "tool access read in a transport connection",
+      "status": "unsupported",
+      "suite": "management"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "durationMs": 0,
+      "error": "no tool key access on the server",
+      "id": "management.tool-access-write-s-a-data-tool-key",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
+      "scenario": "tool access write (S-A_Data, tool key)",
+      "status": "unsupported",
+      "suite": "management"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "durationMs": 0,
+      "error": "no tool key access on the server",
+      "id": "management.plain-management-refused-by-a-secured-device",
+      "peer": "calimero-server",
+      "peerVersion": "3.0-M2",
+      "scenario": "plain management refused by a secured device",
+      "status": "unsupported",
+      "suite": "management"
+    },
+    {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
+      "clientVersion": "v0.2.1",
       "durationMs": 0,
       "error": "no remote device management on the client",
       "id": "management.remote-property-services",
       "peer": "calimero-server",
-      "peerVersion": "3.0-M1",
+      "peerVersion": "3.0-M2",
       "scenario": "remote property services",
       "status": "unsupported",
       "suite": "management"
@@ -5722,10 +5722,10 @@
     {
       "client": "xknx",
       "clientVersion": "4.1.1",
-      "durationMs": 897,
+      "durationMs": 1623,
       "id": "sim.knx-sim-tunnel-write-reaches-the-bus-udp",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: tunnel write reaches the bus (UDP)",
       "status": "pass",
       "suite": "sim"
@@ -5738,10 +5738,10 @@
         "source": "1.1.10",
         "value": 21.5
       },
-      "durationMs": 392,
+      "durationMs": 789,
       "id": "sim.knx-sim-tunnel-read-answered-udp-dpt-9-001",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: tunnel read answered (UDP, DPT 9.001)",
       "status": "pass",
       "suite": "sim"
@@ -5749,10 +5749,10 @@
     {
       "client": "xknx",
       "clientVersion": "4.1.1",
-      "durationMs": 967,
+      "durationMs": 1747,
       "id": "sim.knx-sim-tunnel-write-reaches-the-bus-tcp",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: tunnel write reaches the bus (TCP)",
       "status": "pass",
       "suite": "sim"
@@ -5765,10 +5765,10 @@
         "source": "1.1.10",
         "value": 21.5
       },
-      "durationMs": 394,
+      "durationMs": 751,
       "id": "sim.knx-sim-tunnel-read-answered-tcp-dpt-9-001",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: tunnel read answered (TCP, DPT 9.001)",
       "status": "pass",
       "suite": "sim"
@@ -5776,10 +5776,10 @@
     {
       "client": "xknx",
       "clientVersion": "4.1.1",
-      "durationMs": 5532,
+      "durationMs": 6259,
       "id": "sim.knx-sim-repeated-indication-delivered-once-udp",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: repeated indication delivered once (UDP)",
       "status": "pass",
       "suite": "sim"
@@ -5787,11 +5787,11 @@
     {
       "client": "xknx",
       "clientVersion": "4.1.1",
-      "durationMs": 2927,
+      "durationMs": 3584,
       "error": "xknx 4.1.1 repeats the TUNNELLING_REQUEST once and closes the tunnel (\"Sending TunnellingRequest failed twice\"), as the standard asks; CEMIHandler.send_telegram raises, but the TelegramQueue that sends queued telegrams only logs the CommunicationError, so the adapter's write (xknx.telegrams.put + join), like any application using the queue, cannot see that nothing was sent (xknx#2024, tracked in otfabric/knx-interop#24) (observed: the write was reported as sent; knx-sim acknowledged nothing)",
       "id": "sim.knx-sim-unacknowledged-request-reported-as-failed-udp",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: unacknowledged request reported as failed (UDP)",
       "status": "known-difference",
       "suite": "sim",
@@ -5800,10 +5800,10 @@
     {
       "client": "xknx",
       "clientVersion": "4.1.1",
-      "durationMs": 1425,
+      "durationMs": 1915,
       "id": "sim.knx-sim-secure-tunnel-write-user-2",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: secure tunnel write (user 2)",
       "status": "pass",
       "suite": "sim"
@@ -5816,10 +5816,10 @@
         "source": "1.1.10",
         "value": 21.5
       },
-      "durationMs": 418,
+      "durationMs": 805,
       "id": "sim.knx-sim-secure-tunnel-read-answered-user-2",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: secure tunnel read answered (user 2)",
       "status": "pass",
       "suite": "sim"
@@ -5827,10 +5827,10 @@
     {
       "client": "xknx",
       "clientVersion": "4.1.1",
-      "durationMs": 1378,
+      "durationMs": 1940,
       "id": "sim.knx-sim-data-secure-write-opened-by-the-gateway",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: Data Secure write opened by the gateway",
       "status": "pass",
       "suite": "sim"
@@ -5843,10 +5843,10 @@
         "source": "1.1.10",
         "value": 21.5
       },
-      "durationMs": 421,
+      "durationMs": 897,
       "id": "sim.knx-sim-data-secure-response-of-the-gateway-opened",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: Data Secure response of the gateway opened",
       "status": "pass",
       "suite": "sim"
@@ -5854,10 +5854,10 @@
     {
       "client": "xknx",
       "clientVersion": "4.1.1",
-      "durationMs": 7175,
+      "durationMs": 7957,
       "id": "sim.knx-sim-replayed-secure-wrapper-discarded",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: replayed secure wrapper discarded",
       "status": "pass",
       "suite": "sim"
@@ -5865,10 +5865,10 @@
     {
       "client": "xknx",
       "clientVersion": "4.1.1",
-      "durationMs": 6619,
+      "durationMs": 7447,
       "id": "sim.knx-sim-tampered-secure-wrapper-discarded",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: tampered secure wrapper discarded",
       "status": "pass",
       "suite": "sim"
@@ -5876,10 +5876,10 @@
     {
       "client": "xknx",
       "clientVersion": "4.1.1",
-      "durationMs": 8500,
+      "durationMs": 9165,
       "id": "sim.knx-sim-session-status-close-ends-the-session",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: SESSION_STATUS close ends the session",
       "status": "pass",
       "suite": "sim"
@@ -5888,12 +5888,12 @@
       "client": "xknx",
       "clientVersion": "4.1.1",
       "data": {
-        "delayMs": 558
+        "delayMs": 525
       },
-      "durationMs": 6976,
+      "durationMs": 7985,
       "id": "sim.knx-sim-router-routing-busy-holds-back-the-answer-500-ms",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim router: ROUTING_BUSY holds back the answer (500 ms)",
       "status": "pass",
       "suite": "sim"
@@ -5904,404 +5904,215 @@
       "durationMs": 0,
       "id": "sim.knx-sim-router-answering-goes-on-after-routing-lost-message",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim router: answering goes on after ROUTING_LOST_MESSAGE",
       "status": "pass",
       "suite": "sim"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
-      "durationMs": 3885,
+      "clientVersion": "6.4.4",
+      "durationMs": 3830,
       "id": "sim.knx-sim-tunnel-write-reaches-the-bus-udp",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: tunnel write reaches the bus (UDP)",
       "status": "pass",
       "suite": "sim"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "data": "0C33",
         "source": "1.1.10",
         "value": 21.5
       },
-      "durationMs": 2663,
+      "durationMs": 2992,
       "id": "sim.knx-sim-tunnel-read-answered-udp-dpt-9-001",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: tunnel read answered (UDP, DPT 9.001)",
       "status": "pass",
       "suite": "sim"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
-      "durationMs": 1847,
+      "clientVersion": "6.4.4",
+      "durationMs": 1967,
       "id": "sim.knx-sim-tunnel-write-reaches-the-bus-tcp",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: tunnel write reaches the bus (TCP)",
       "status": "pass",
       "suite": "sim"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
         "data": "0C33",
         "source": "1.1.10",
         "value": 21.5
       },
-      "durationMs": 682,
+      "durationMs": 966,
       "id": "sim.knx-sim-tunnel-read-answered-tcp-dpt-9-001",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: tunnel read answered (TCP, DPT 9.001)",
       "status": "pass",
       "suite": "sim"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
-      "durationMs": 7791,
+      "clientVersion": "6.4.4",
+      "durationMs": 8662,
       "id": "sim.knx-sim-repeated-indication-delivered-once-udp",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: repeated indication delivered once (UDP)",
       "status": "pass",
       "suite": "sim"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
-      "durationMs": 3862,
-      "error": "KNXUltimate 6.3.2's KNXClient.write returns void (fire and forget): the adapter, like any KNXUltimate application, cannot tell a write the gateway never acknowledged from one it did (observed: the write was reported as sent; knx-sim acknowledged nothing)",
+      "clientVersion": "6.4.4",
+      "durationMs": 5768,
       "id": "sim.knx-sim-unacknowledged-request-reported-as-failed-udp",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: unacknowledged request reported as failed (UDP)",
-      "status": "known-difference",
-      "suite": "sim",
-      "waiver": "knxultimate-unacked-write-reported"
+      "status": "pass",
+      "suite": "sim"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "durationMs": 0,
       "error": "no KNX IP Secure client",
       "id": "sim.knx-sim-secure-tunnel-write-user-2",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: secure tunnel write (user 2)",
       "status": "unsupported",
       "suite": "sim"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "durationMs": 0,
       "error": "no KNX IP Secure client",
       "id": "sim.knx-sim-secure-tunnel-read-answered-user-2",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: secure tunnel read answered (user 2)",
       "status": "unsupported",
       "suite": "sim"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "durationMs": 0,
       "error": "no KNX IP Secure client",
       "id": "sim.knx-sim-data-secure-write-opened-by-the-gateway",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: Data Secure write opened by the gateway",
       "status": "unsupported",
       "suite": "sim"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "durationMs": 0,
       "error": "no KNX IP Secure client",
       "id": "sim.knx-sim-data-secure-response-of-the-gateway-opened",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: Data Secure response of the gateway opened",
       "status": "unsupported",
       "suite": "sim"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "durationMs": 0,
       "error": "no KNX IP Secure client",
       "id": "sim.knx-sim-replayed-secure-wrapper-discarded",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: replayed secure wrapper discarded",
       "status": "unsupported",
       "suite": "sim"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "durationMs": 0,
       "error": "no KNX IP Secure client",
       "id": "sim.knx-sim-tampered-secure-wrapper-discarded",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: tampered secure wrapper discarded",
       "status": "unsupported",
       "suite": "sim"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "durationMs": 0,
       "error": "no KNX IP Secure client",
       "id": "sim.knx-sim-session-status-close-ends-the-session",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: SESSION_STATUS close ends the session",
       "status": "unsupported",
       "suite": "sim"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "durationMs": 0,
       "error": "no KNX IP Secure client",
       "id": "sim.knx-sim-idle-secure-session-kept-alive-past-60-s",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: idle secure session kept alive past 60 s",
       "status": "unsupported",
       "suite": "sim"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "data": {
-        "delayMs": 4
+        "delayMs": 531
       },
-      "durationMs": 6936,
-      "error": "KNXUltimate 6.3.2 reports a received ROUTING_BUSY as an error event and keeps sending: it answered 5 ms after a ROUTING_BUSY with wait time 500 ms (KNXnet/IP routing flow control asks for a pause of at least the wait time) (observed: answered 4 ms after a ROUTING_BUSY with wait time 500 ms)",
+      "durationMs": 8080,
       "id": "sim.knx-sim-router-routing-busy-holds-back-the-answer-500-ms",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim router: ROUTING_BUSY holds back the answer (500 ms)",
-      "status": "known-difference",
-      "suite": "sim",
-      "waiver": "knxultimate-routing-busy-ignored"
+      "status": "pass",
+      "suite": "sim"
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
+      "clientVersion": "6.4.4",
       "durationMs": 0,
       "id": "sim.knx-sim-router-answering-goes-on-after-routing-lost-message",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim router: answering goes on after ROUTING_LOST_MESSAGE",
       "status": "pass",
-      "suite": "sim"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 663,
-      "id": "sim.knx-sim-tunnel-write-reaches-the-bus-udp",
-      "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
-      "scenario": "knx-sim: tunnel write reaches the bus (UDP)",
-      "status": "pass",
-      "suite": "sim"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "text": "21.5 \u00b0C",
-        "value": 21.5
-      },
-      "durationMs": 464,
-      "id": "sim.knx-sim-tunnel-read-answered-udp-dpt-9-001",
-      "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
-      "scenario": "knx-sim: tunnel read answered (UDP, DPT 9.001)",
-      "status": "pass",
-      "suite": "sim"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 3754,
-      "id": "sim.knx-sim-tunnel-write-reaches-the-bus-tcp",
-      "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
-      "scenario": "knx-sim: tunnel write reaches the bus (TCP)",
-      "status": "pass",
-      "suite": "sim"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "text": "21.5 \u00b0C",
-        "value": 21.5
-      },
-      "durationMs": 3495,
-      "id": "sim.knx-sim-tunnel-read-answered-tcp-dpt-9-001",
-      "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
-      "scenario": "knx-sim: tunnel read answered (TCP, DPT 9.001)",
-      "status": "pass",
-      "suite": "sim"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 5810,
-      "id": "sim.knx-sim-repeated-indication-delivered-once-udp",
-      "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
-      "scenario": "knx-sim: repeated indication delivered once (UDP)",
-      "status": "pass",
-      "suite": "sim"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 2734,
-      "id": "sim.knx-sim-unacknowledged-request-reported-as-failed-udp",
-      "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
-      "scenario": "knx-sim: unacknowledged request reported as failed (UDP)",
-      "status": "pass",
-      "suite": "sim"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 5218,
-      "id": "sim.knx-sim-secure-tunnel-write-user-2",
-      "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
-      "scenario": "knx-sim: secure tunnel write (user 2)",
-      "status": "pass",
-      "suite": "sim"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "data": {
-        "text": "21.5 \u00b0C",
-        "value": 21.5
-      },
-      "durationMs": 4589,
-      "id": "sim.knx-sim-secure-tunnel-read-answered-user-2",
-      "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
-      "scenario": "knx-sim: secure tunnel read answered (user 2)",
-      "status": "pass",
-      "suite": "sim"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 5236,
-      "error": "the same cause as calimero-tools-data-secure-tunnel: calimero-tools 3.0-M1 send and read Data Secure groups only through a surrogate device with a tool key (\"no device toolkey for 0.0.0\"); knx-sim has none on its bus (observed: 13:07:11.627 [ERROR  ] io.calimero.tools.ProcComm: completed with error io.calimero.secure.KnxSecureException: no device toolkey for 0.0.0)",
-      "id": "sim.knx-sim-data-secure-write-opened-by-the-gateway",
-      "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
-      "scenario": "knx-sim: Data Secure write opened by the gateway",
-      "status": "known-difference",
-      "suite": "sim",
-      "waiver": "calimero-tools-data-secure-sim"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 4562,
-      "error": "the same cause as calimero-tools-data-secure-tunnel: calimero-tools 3.0-M1 send and read Data Secure groups only through a surrogate device with a tool key (\"no device toolkey for 0.0.0\"); knx-sim has none on its bus (observed: 13:07:13.188 [INFO   ] io.calimero.knxnetip.KNX IP \ud83d\udd12 Tunneling 172.18.0.2:3671: connection established (data endpoint 172.18.0.2:3,671, channel 2, tunneling address 1.1.242) 13:07:16.238 [ERROR  ] io.calimero.tools.ProcComm: completed with error io.calimero.secure.KnxSecureException: no device toolkey for 0.0.0)",
-      "id": "sim.knx-sim-data-secure-response-of-the-gateway-opened",
-      "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
-      "scenario": "knx-sim: Data Secure response of the gateway opened",
-      "status": "known-difference",
-      "suite": "sim",
-      "waiver": "calimero-tools-data-secure-sim"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 8680,
-      "id": "sim.knx-sim-replayed-secure-wrapper-discarded",
-      "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
-      "scenario": "knx-sim: replayed secure wrapper discarded",
-      "status": "pass",
-      "suite": "sim"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 8024,
-      "id": "sim.knx-sim-tampered-secure-wrapper-discarded",
-      "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
-      "scenario": "knx-sim: tampered secure wrapper discarded",
-      "status": "pass",
-      "suite": "sim"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 9688,
-      "error": "calimero-tools 3.0-M1 (calimero-core 3.0-M1) keeps its tunnel and TCP connection after the gateway's SESSION_STATUS close: 18 s later knx-sim still had the channel, and the tool logged nothing; the status is known to the code (statusMsg) but a close from the server is not acted on (observed: 3 s after SESSION_STATUS close the client still held its tunnel ({'connects': 1, 'channels': 1, 'sessions': 1}))",
-      "id": "sim.knx-sim-session-status-close-ends-the-session",
-      "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
-      "scenario": "knx-sim: SESSION_STATUS close ends the session",
-      "status": "known-difference",
-      "suite": "sim",
-      "waiver": "calimero-tools-session-close-ignored"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 0,
-      "error": "no routing group responder",
-      "id": "sim.knx-sim-router-routing-busy-holds-back-the-answer-500-ms",
-      "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
-      "scenario": "knx-sim router: ROUTING_BUSY holds back the answer (500 ms)",
-      "status": "unsupported",
-      "suite": "sim"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 0,
-      "error": "no routing group responder",
-      "id": "sim.knx-sim-router-answering-goes-on-after-routing-lost-message",
-      "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
-      "scenario": "knx-sim router: answering goes on after ROUTING_LOST_MESSAGE",
-      "status": "unsupported",
       "suite": "sim"
     },
     {
       "client": "knxd",
       "clientVersion": "0.14.73",
-      "durationMs": 541,
+      "durationMs": 1273,
       "id": "sim.knx-sim-tunnel-write-reaches-the-bus-udp",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: tunnel write reaches the bus (UDP)",
       "status": "pass",
       "suite": "sim"
@@ -6313,10 +6124,10 @@
         "data": "0C33",
         "source": "1.1.10"
       },
-      "durationMs": 628,
+      "durationMs": 801,
       "id": "sim.knx-sim-tunnel-read-answered-udp-dpt-9-001",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: tunnel read answered (UDP, DPT 9.001)",
       "status": "pass",
       "suite": "sim"
@@ -6328,7 +6139,7 @@
       "error": "no TCP",
       "id": "sim.knx-sim-tunnel-write-reaches-the-bus-tcp",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: tunnel write reaches the bus (TCP)",
       "status": "unsupported",
       "suite": "sim"
@@ -6340,7 +6151,7 @@
       "error": "no TCP",
       "id": "sim.knx-sim-tunnel-read-answered-tcp-dpt-9-001",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: tunnel read answered (TCP, DPT 9.001)",
       "status": "unsupported",
       "suite": "sim"
@@ -6348,10 +6159,10 @@
     {
       "client": "knxd",
       "clientVersion": "0.14.73",
-      "durationMs": 5819,
+      "durationMs": 6469,
       "id": "sim.knx-sim-repeated-indication-delivered-once-udp",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: repeated indication delivered once (UDP)",
       "status": "pass",
       "suite": "sim"
@@ -6359,10 +6170,10 @@
     {
       "client": "knxd",
       "clientVersion": "0.14.73",
-      "durationMs": 3894,
+      "durationMs": 4274,
       "id": "sim.knx-sim-unacknowledged-request-reported-as-failed-udp",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: unacknowledged request reported as failed (UDP)",
       "status": "pass",
       "suite": "sim"
@@ -6374,7 +6185,7 @@
       "error": "no KNX IP Secure client",
       "id": "sim.knx-sim-secure-tunnel-write-user-2",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: secure tunnel write (user 2)",
       "status": "unsupported",
       "suite": "sim"
@@ -6386,7 +6197,7 @@
       "error": "no KNX IP Secure client",
       "id": "sim.knx-sim-secure-tunnel-read-answered-user-2",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: secure tunnel read answered (user 2)",
       "status": "unsupported",
       "suite": "sim"
@@ -6398,7 +6209,7 @@
       "error": "no KNX IP Secure client",
       "id": "sim.knx-sim-data-secure-write-opened-by-the-gateway",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: Data Secure write opened by the gateway",
       "status": "unsupported",
       "suite": "sim"
@@ -6410,7 +6221,7 @@
       "error": "no KNX IP Secure client",
       "id": "sim.knx-sim-data-secure-response-of-the-gateway-opened",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: Data Secure response of the gateway opened",
       "status": "unsupported",
       "suite": "sim"
@@ -6422,7 +6233,7 @@
       "error": "no KNX IP Secure client",
       "id": "sim.knx-sim-replayed-secure-wrapper-discarded",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: replayed secure wrapper discarded",
       "status": "unsupported",
       "suite": "sim"
@@ -6434,7 +6245,7 @@
       "error": "no KNX IP Secure client",
       "id": "sim.knx-sim-tampered-secure-wrapper-discarded",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: tampered secure wrapper discarded",
       "status": "unsupported",
       "suite": "sim"
@@ -6446,7 +6257,7 @@
       "error": "no KNX IP Secure client",
       "id": "sim.knx-sim-session-status-close-ends-the-session",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: SESSION_STATUS close ends the session",
       "status": "unsupported",
       "suite": "sim"
@@ -6458,7 +6269,7 @@
       "error": "no KNX IP Secure client",
       "id": "sim.knx-sim-idle-secure-session-kept-alive-past-60-s",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: idle secure session kept alive past 60 s",
       "status": "unsupported",
       "suite": "sim"
@@ -6467,13 +6278,13 @@
       "client": "knxd",
       "clientVersion": "0.14.73",
       "data": {
-        "delayMs": 76
+        "delayMs": 72
       },
-      "durationMs": 8252,
-      "error": "knxd 0.14.73 defines ROUTING_BUSY (src/libserver/eibnetip.h) but its router backend does not act on a received one: it answered 31 to 114 ms after a ROUTING_BUSY with wait time 500 ms (observed: answered 76 ms after a ROUTING_BUSY with wait time 500 ms)",
+      "durationMs": 9095,
+      "error": "knxd 0.14.73 defines ROUTING_BUSY (src/libserver/eibnetip.h) but its router backend does not act on a received one: it answered 31 to 114 ms after a ROUTING_BUSY with wait time 500 ms (observed: answered 72 ms after a ROUTING_BUSY with wait time 500 ms)",
       "id": "sim.knx-sim-router-routing-busy-holds-back-the-answer-500-ms",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim router: ROUTING_BUSY holds back the answer (500 ms)",
       "status": "known-difference",
       "suite": "sim",
@@ -6485,29 +6296,214 @@
       "durationMs": 0,
       "id": "sim.knx-sim-router-answering-goes-on-after-routing-lost-message",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim router: answering goes on after ROUTING_LOST_MESSAGE",
       "status": "pass",
       "suite": "sim"
     },
     {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "durationMs": 2127,
+      "id": "sim.knx-sim-tunnel-write-reaches-the-bus-udp",
+      "peer": "cbsigma",
+      "peerVersion": "v0.2.1",
+      "scenario": "knx-sim: tunnel write reaches the bus (UDP)",
+      "status": "pass",
+      "suite": "sim"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "data": {
+        "text": "21.5 \u00b0C",
+        "value": 21.5
+      },
+      "durationMs": 1246,
+      "id": "sim.knx-sim-tunnel-read-answered-udp-dpt-9-001",
+      "peer": "cbsigma",
+      "peerVersion": "v0.2.1",
+      "scenario": "knx-sim: tunnel read answered (UDP, DPT 9.001)",
+      "status": "pass",
+      "suite": "sim"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "durationMs": 4891,
+      "id": "sim.knx-sim-tunnel-write-reaches-the-bus-tcp",
+      "peer": "cbsigma",
+      "peerVersion": "v0.2.1",
+      "scenario": "knx-sim: tunnel write reaches the bus (TCP)",
+      "status": "pass",
+      "suite": "sim"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "data": {
+        "text": "21.5 \u00b0C",
+        "value": 21.5
+      },
+      "durationMs": 4098,
+      "id": "sim.knx-sim-tunnel-read-answered-tcp-dpt-9-001",
+      "peer": "cbsigma",
+      "peerVersion": "v0.2.1",
+      "scenario": "knx-sim: tunnel read answered (TCP, DPT 9.001)",
+      "status": "pass",
+      "suite": "sim"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "durationMs": 6507,
+      "id": "sim.knx-sim-repeated-indication-delivered-once-udp",
+      "peer": "cbsigma",
+      "peerVersion": "v0.2.1",
+      "scenario": "knx-sim: repeated indication delivered once (UDP)",
+      "status": "pass",
+      "suite": "sim"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "durationMs": 3705,
+      "id": "sim.knx-sim-unacknowledged-request-reported-as-failed-udp",
+      "peer": "cbsigma",
+      "peerVersion": "v0.2.1",
+      "scenario": "knx-sim: unacknowledged request reported as failed (UDP)",
+      "status": "pass",
+      "suite": "sim"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "durationMs": 6043,
+      "id": "sim.knx-sim-secure-tunnel-write-user-2",
+      "peer": "cbsigma",
+      "peerVersion": "v0.2.1",
+      "scenario": "knx-sim: secure tunnel write (user 2)",
+      "status": "pass",
+      "suite": "sim"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "data": {
+        "text": "21.5 \u00b0C",
+        "value": 21.5
+      },
+      "durationMs": 5379,
+      "id": "sim.knx-sim-secure-tunnel-read-answered-user-2",
+      "peer": "cbsigma",
+      "peerVersion": "v0.2.1",
+      "scenario": "knx-sim: secure tunnel read answered (user 2)",
+      "status": "pass",
+      "suite": "sim"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "durationMs": 5981,
+      "error": "the same cause as calimero-tools-data-secure-tunnel: calimero-tools 3.0-M2 send and read Data Secure groups only through a surrogate device with a tool key (\"no device toolkey for 0.0.0\"); knx-sim has none on its bus (observed: 12:47:39.011 [ERROR  ] io.calimero.tools.ProcComm: completed with error io.calimero.secure.KnxSecureException: no device toolkey for 0.0.0)",
+      "id": "sim.knx-sim-data-secure-write-opened-by-the-gateway",
+      "peer": "cbsigma",
+      "peerVersion": "v0.2.1",
+      "scenario": "knx-sim: Data Secure write opened by the gateway",
+      "status": "known-difference",
+      "suite": "sim",
+      "waiver": "calimero-tools-data-secure-sim"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "durationMs": 5322,
+      "error": "the same cause as calimero-tools-data-secure-tunnel: calimero-tools 3.0-M2 send and read Data Secure groups only through a surrogate device with a tool key (\"no device toolkey for 0.0.0\"); knx-sim has none on its bus (observed: 12:47:41.467 [INFO   ] io.calimero.knxnetip.KNX IP \ud83d\udd12 Tunneling tcp://172.21.0.2:3671: connection established (data endpoint tcp://172.21.0.2:3671, channel 2, tunneling address 1.1.241) 12:47:44.494 [ERROR  ] io.calimero.tools.ProcComm: completed with error io.calimero.secure.KnxSecureException: no device toolkey for 0.0.0)",
+      "id": "sim.knx-sim-data-secure-response-of-the-gateway-opened",
+      "peer": "cbsigma",
+      "peerVersion": "v0.2.1",
+      "scenario": "knx-sim: Data Secure response of the gateway opened",
+      "status": "known-difference",
+      "suite": "sim",
+      "waiver": "calimero-tools-data-secure-sim"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "durationMs": 9521,
+      "id": "sim.knx-sim-replayed-secure-wrapper-discarded",
+      "peer": "cbsigma",
+      "peerVersion": "v0.2.1",
+      "scenario": "knx-sim: replayed secure wrapper discarded",
+      "status": "pass",
+      "suite": "sim"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "durationMs": 8605,
+      "id": "sim.knx-sim-tampered-secure-wrapper-discarded",
+      "peer": "cbsigma",
+      "peerVersion": "v0.2.1",
+      "scenario": "knx-sim: tampered secure wrapper discarded",
+      "status": "pass",
+      "suite": "sim"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "durationMs": 10302,
+      "error": "calimero-tools 3.0-M2 (calimero-core 3.0-M2) keeps its tunnel and TCP connection after the gateway's SESSION_STATUS close: 18 s later knx-sim still had the channel, and the tool logged nothing; the status is known to the code (statusMsg) but a close from the server is not acted on (observed: 3 s after SESSION_STATUS close the client still held its tunnel ({'connects': 1, 'channels': 1, 'sessions': 1}))",
+      "id": "sim.knx-sim-session-status-close-ends-the-session",
+      "peer": "cbsigma",
+      "peerVersion": "v0.2.1",
+      "scenario": "knx-sim: SESSION_STATUS close ends the session",
+      "status": "known-difference",
+      "suite": "sim",
+      "waiver": "calimero-tools-session-close-ignored"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "durationMs": 0,
+      "error": "no routing group responder",
+      "id": "sim.knx-sim-router-routing-busy-holds-back-the-answer-500-ms",
+      "peer": "cbsigma",
+      "peerVersion": "v0.2.1",
+      "scenario": "knx-sim router: ROUTING_BUSY holds back the answer (500 ms)",
+      "status": "unsupported",
+      "suite": "sim"
+    },
+    {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "durationMs": 0,
+      "error": "no routing group responder",
+      "id": "sim.knx-sim-router-answering-goes-on-after-routing-lost-message",
+      "peer": "cbsigma",
+      "peerVersion": "v0.2.1",
+      "scenario": "knx-sim router: answering goes on after ROUTING_LOST_MESSAGE",
+      "status": "unsupported",
+      "suite": "sim"
+    },
+    {
       "client": "xknx",
       "clientVersion": "4.1.1",
-      "durationMs": 73529,
+      "durationMs": 73943,
       "id": "sim.knx-sim-idle-secure-session-kept-alive-past-60-s",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: idle secure session kept alive past 60 s",
       "status": "pass",
       "suite": "sim"
     },
     {
       "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
-      "durationMs": 74987,
+      "clientVersion": "3.0-M2",
+      "durationMs": 75620,
       "id": "sim.knx-sim-idle-secure-session-kept-alive-past-60-s",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "knx-sim: idle secure session kept alive past 60 s",
       "status": "pass",
       "suite": "sim"
@@ -6525,18 +6521,7 @@
     },
     {
       "client": "knxultimate",
-      "clientVersion": "6.3.2",
-      "durationMs": 0,
-      "error": "no keyring operation",
-      "id": "files.keyring-the-test-profile-scripts-secure-fixture-py",
-      "peer": "-",
-      "scenario": "keyring: the test profile (scripts/secure-fixture.py)",
-      "status": "unsupported",
-      "suite": "files"
-    },
-    {
-      "client": "calimero-tools",
-      "clientVersion": "3.0-M1",
+      "clientVersion": "6.4.4",
       "durationMs": 0,
       "error": "no keyring operation",
       "id": "files.keyring-the-test-profile-scripts-secure-fixture-py",
@@ -6557,9 +6542,20 @@
       "suite": "files"
     },
     {
+      "client": "calimero-tools",
+      "clientVersion": "3.0-M2",
+      "durationMs": 0,
+      "error": "no keyring operation",
+      "id": "files.keyring-the-test-profile-scripts-secure-fixture-py",
+      "peer": "-",
+      "scenario": "keyring: the test profile (scripts/secure-fixture.py)",
+      "status": "unsupported",
+      "suite": "files"
+    },
+    {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
-      "durationMs": 152,
+      "clientVersion": "v0.2.1",
+      "durationMs": 305,
       "id": "files.keyring-the-test-profile-scripts-secure-fixture-py",
       "peer": "fixture",
       "scenario": "keyring: the test profile (scripts/secure-fixture.py)",
@@ -6568,19 +6564,19 @@
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
-      "durationMs": 181,
+      "clientVersion": "v0.2.1",
+      "durationMs": 369,
       "id": "files.keyring-the-test-profile-written-by-knx-sim",
       "peer": "cbsigma",
-      "peerVersion": "v0.2.0",
+      "peerVersion": "v0.2.1",
       "scenario": "keyring: the test profile written by knx-sim",
       "status": "pass",
       "suite": "files"
     },
     {
       "client": "cbsigma",
-      "clientVersion": "v0.2.0",
-      "durationMs": 159,
+      "clientVersion": "v0.2.1",
+      "durationMs": 345,
       "id": "files.keyring-wrong-password-refused",
       "peer": "-",
       "scenario": "keyring: wrong password refused",
@@ -6589,10 +6585,10 @@
     }
   ],
   "schemaVersion": "1.0",
-  "startedAt": "2026-11-07T12:53:55.382760+00:00",
+  "startedAt": "2026-12-24T12:31:15.843218+00:00",
   "summary": {
-    "known-difference": 12,
-    "pass": 327,
+    "known-difference": 10,
+    "pass": 329,
     "unsupported": 77
   }
 }

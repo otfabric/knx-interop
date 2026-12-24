@@ -732,9 +732,8 @@ class Matrix:
     # -- cB-Sigma knx-sim (the sim suite) --------------------------------
     def start_sim(self, *flags):
         """A fresh knx-sim gateway (or with --routing a router) per
-        scenario: knx-sim numbers its tunnels from 1.1.241 by channel and
-        never reuses a channel number, so a long-lived one runs out of the
-        addresses it announces (and Data Secure senders)."""
+        scenario, so no scenario sees another's tunnels and counters (and
+        up to v0.2.0 knx-sim never reused a tunnel address, knx-sim#1)."""
         name = "knxi-sim-%s" % uuid.uuid4().hex[:6]
         sh(["docker", "run", "-d", "--name", name, "--network", self.net, self.image(SIMULATOR), "sim"] + list(flags), check=True)
         deadline = time.monotonic() + 30

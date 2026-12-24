@@ -60,8 +60,8 @@ type simState struct {
 	gw     *sim.Server
 	router *knx.Router
 	// raw sends the test's own routing indications past the router's flow
-	// control: the router sees its own ROUTING_BUSY on the multicast
-	// loopback and would hold them back too.
+	// control: a router's own frames must not depend on the pause it asks
+	// for (up to v0.2.0 it even paused on its own ROUTING_BUSY, knx#1).
 	raw    *net.UDPConn
 	mu     sync.Mutex
 	frames []routed

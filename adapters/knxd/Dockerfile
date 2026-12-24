@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: MIT
 # knxd 0.14.73-1 (GPL-2.0) from Debian trixie — https://github.com/knxd/knxd
 ARG BASE_REGISTRY=docker.io/library
-FROM ${BASE_REGISTRY}/debian:trixie-slim@sha256:a72b4433de1cf7d6bae0c4cee74d0547f58601a643b3375f070c51600d63b6b2
+FROM ${BASE_REGISTRY}/debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979
 ARG KNXD_VERSION=0.14.73-1
 RUN apt-get update -qq && apt-get install -y -qq --no-install-recommends knxd=${KNXD_VERSION} knxd-tools=${KNXD_VERSION} gawk procps \
     && rm -rf /var/lib/apt/lists/* && knxd --version | head -1

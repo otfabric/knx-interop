@@ -125,7 +125,7 @@ discover)
 		END{print "]"}')
 	finish pass "{\"devices\":$devs}" ;;
 describe)
-	# Text output: with --nat, calimero-tools 3.0-M1's JSON formatter throws
+	# Text output: with --nat, calimero-tools 3.0-M2's JSON formatter throws
 	# a NullPointerException (no network interface for the result).
 	out=$(tools describe "$TARGET" $(opts))
 	name=$(printf '%s\n' "$out" | sed -n 's/^"\(.*\)" *$/\1/p' | head -1)
@@ -216,7 +216,7 @@ remote-property)
 	[ "$CONNECTED" = 1 ] && ropts="$ropts -c"
 	if [ "$TOOLACCESS" = 1 ]; then
 		# The device's tool key comes from the keyring. Calimero tools
-		# 3.0-M1 computes the MAC over the source address it sends (0.0.0
+		# 3.0-M2 computes the MAC over the source address it sends (0.0.0
 		# unless -k), which the server replaces by the tunnel address: -k
 		# gives the address the server assigns to this tunnel (the first,
 		# or user 2's bound address).

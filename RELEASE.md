@@ -8,6 +8,24 @@ with `manifest.json`, and takes this file's section of that version as the
 release notes. Add the
 section, headed exactly `## vX.Y.Z` and closed by a line `---`, first.
 
+## v0.10.5
+
+**Date:** 2026-12-24
+**Previous release:** v0.10.4
+
+### Changed
+
+- Calimero server and tools 3.0-M2 (were 3.0-M1), the official images pinned by digest. Those images run as the user `app` now; the adapters add their files as root and go back to that user.
+- `calimero-server`: the adapter runs the JVM with one virtual thread carrier. Calimero server 3.0-M2 starts its dispatcher thread before it sets the flag that thread checks, so a server sometimes accepted tunnels and never confirmed a frame (docs/INTEROPERABILITY.md, Other observations).
+- KNXUltimate 6.4.4 (was 6.3.2). It waits for the time a ROUTING_BUSY asks for and its `write` returns a promise that rejects when a request is not acknowledged; the adapter awaits it. The known differences `knxultimate-routing-busy-ignored` and `knxultimate-unacked-write-reported` are gone.
+- cB-Sigma knx v0.2.1 and knx-sim v0.2.1 (were v0.2.0): the simulator reuses the tunnel addresses it announces, and a plain router ignores its own datagrams.
+- Base images python:3.12-slim-bookworm, node:22-bookworm-slim, debian:trixie-slim and golang:1.27.5-trixie at their current digests.
+- The two known differences of Calimero server and those of Calimero tools still reproduce with 3.0-M2; the fix of the control endpoint (d276d8a8) is not in that milestone.
+- The container contract (1.6), the scenarios, the fixtures and the schemas are unchanged. knxd 0.14.73-1 and xknx 4.1.1 are unchanged.
+- The full matrix of the third-party stacks: 329 pass, 10 known differences, 77 unsupported, 0 fail.
+
+---
+
 ## v0.10.4
 
 **Date:** 2026-12-14

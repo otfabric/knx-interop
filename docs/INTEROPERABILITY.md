@@ -2,14 +2,14 @@
 
 Run of 2026-11-07 on Docker Desktop (macOS, arm64), report
 [reports/latest.json](../reports/latest.json) /
-[reports/latest.md](../reports/latest.md): **327 pass, 12 known
+[reports/latest.md](../reports/latest.md): **329 pass, 10 known
 differences, 77 unsupported, 0 fail** (416 results), the third-party stacks
 among themselves. Each cell counts the results in which that
 implementation took the role named in the row.
 
-Versions: calimero-server and calimero-tools 3.0-M1 (official images,
+Versions: calimero-server and calimero-tools 3.0-M2 (official images,
 pinned by digest), knxd 0.14.73-1 (Debian trixie), xknx 4.1.1, KNXUltimate
-6.3.2, cB-Sigma knx v0.2.0 and knx-sim v0.2.0, probe 1.0.
+6.4.4, cB-Sigma knx v0.2.1 and knx-sim v0.2.1, probe 1.0.
 
 A system under test runs this matrix from its own repository with its own
 adapter (`--adapter`): go-knx's results are in
@@ -89,11 +89,10 @@ with a system under test as the device (go-knx).
 
 | Implementation | Difference | Evidence |
 |---|---|---|
-| calimero-server 3.0-M1 | About 10 s without answers after a 3-octet datagram, and after a CONNECT_REQUEST whose CRI has length 0; its log shows the control endpoint starting again | probe negative suite; server log |
+| calimero-server 3.0-M2 | About 10 s without answers after a 3-octet datagram, and after a CONNECT_REQUEST whose CRI has length 0; its log shows the control endpoint starting again | probe negative suite; server log |
 | knxd 0.14.73 | Ignores ROUTING_BUSY: answered 31 to 114 ms after a ROUTING_BUSY with wait time 500 ms | sim suite; its router backend has no handling for it |
-| KNXUltimate 6.3.2 | Ignores ROUTING_BUSY (an error event only; answered after 5 ms); `write` is fire and forget, so an unacknowledged tunnelling request is not reported | sim suite; `KNXClient.ts` |
 | xknx 4.1.1 | Repeats an unacknowledged TUNNELLING_REQUEST once and closes the tunnel, as the standard asks, but its telegram queue only logs the failure: the application's write does not fail | sim suite; `telegram_queue.py` |
-| calimero-tools 3.0-M1 | Keeps its tunnel and connection after the gateway's SESSION_STATUS close (still open 18 s later) | sim suite |
+| calimero-tools 3.0-M2 | Keeps its tunnel and connection after the gateway's SESSION_STATUS close (still open 18 s later) | sim suite |
 
 ## Failures investigated and fixed
 
@@ -113,30 +112,40 @@ fixed in the harness (2026-10-29 and 2026-10-30):
 | KNXUltimate | [#117](https://github.com/Supergiovane/KNXUltimate/issues/117): the description request announces port 3671 | fixed in 6.3.2 |
 | calimero-tools | [#24](https://github.com/calimero-project/calimero-tools/issues/24): `describe --json --nat` NullPointerException | open |
 | knxd | [#537](https://github.com/knxd/knxd/issues/537) (our [#667](https://github.com/knxd/knxd/issues/667) closed as its duplicate): the `ipt` client never sends its DISCONNECT_REQUEST | open, tracked in [#30](https://github.com/otfabric/knx-interop/issues/30) |
-| calimero-server | not reported: the control endpoint crash is fixed on master (d276d8a8), not released yet | — |
+| calimero-server | not reported: the control endpoint crash is fixed on master (d276d8a8), not in 3.0-M2 | — |
 | knxd | [#669](https://github.com/knxd/knxd/issues/669): ROUTING_BUSY is not acted on | open, tracked in [#21](https://github.com/otfabric/knx-interop/issues/21) |
-| KNXUltimate | [#118](https://github.com/Supergiovane/KNXUltimate/issues/118): ROUTING_BUSY only emits an error | open, tracked in [#22](https://github.com/otfabric/knx-interop/issues/22) |
-| KNXUltimate | [#119](https://github.com/Supergiovane/KNXUltimate/issues/119): `write()` cannot report an unacknowledged request (feature request) | open, tracked in [#23](https://github.com/otfabric/knx-interop/issues/23) |
+| KNXUltimate | [#118](https://github.com/Supergiovane/KNXUltimate/issues/118): ROUTING_BUSY only emits an error | fixed (6.4.4 passes the scenario) |
+| KNXUltimate | [#119](https://github.com/Supergiovane/KNXUltimate/issues/119): `write()` cannot report an unacknowledged request (feature request) | fixed (the promise of `write()` rejects; 6.4.4 passes the scenario) |
 | xknx | [#2024](https://github.com/XKNX/xknx/issues/2024): queued telegrams cannot report a send failure (feature request) | open, tracked in [#24](https://github.com/otfabric/knx-interop/issues/24) |
 | calimero-core | [#181](https://github.com/calimero-project/calimero-core/issues/181): SESSION_STATUS close ignored after authentication | open, tracked in [#25](https://github.com/otfabric/knx-interop/issues/25) |
-| cB-Sigma knx-sim | [#1](https://github.com/cB-Sigma/knx-sim/issues/1): tunnel addresses grow beyond the announced slots | open, tracked in [#26](https://github.com/otfabric/knx-interop/issues/26) |
-| cB-Sigma knx | [#1](https://github.com/cB-Sigma/knx/issues/1): the plain router pauses on its own ROUTING_BUSY | open, tracked in [#27](https://github.com/otfabric/knx-interop/issues/27) |
-| calimero-core | [#176](https://github.com/calimero-project/calimero-core/issues/176) (by another reporter): S-A_Sync_Res random loses trailing zero octets | fixed on master (368d0929), not released yet |
+| cB-Sigma knx-sim | [#1](https://github.com/cB-Sigma/knx-sim/issues/1): tunnel addresses grow beyond the announced slots | fixed in v0.2.1 |
+| cB-Sigma knx | [#1](https://github.com/cB-Sigma/knx/issues/1): the plain router pauses on its own ROUTING_BUSY | fixed in v0.2.1 |
+| calimero-core | [#176](https://github.com/calimero-project/calimero-core/issues/176) (by another reporter): S-A_Sync_Res random loses trailing zero octets | fixed on master (368d0929), not in 3.0-M2 |
 
 ## Other observations
 
-- KNX Secure: calimero-server 3.0-M1's secure routing needs a latency
+- KNX Secure: calimero-server 3.0-M2's secure routing needs a latency
   tolerance (`<routing latencyTolerance="1000">`) and fails in the official
   image with "module io.calimero.core does not open io.calimero.knxnetip
   to module io.calimero.server" unless the JVM runs with `--add-opens
   io.calimero.core/io.calimero.knxnetip=io.calimero.server`; the adapter
   sets both.
+- calimero-server 3.0-M2 sometimes starts without its dispatcher: `KnxServerGateway.run`
+  starts the "subnet dispatcher" thread and only then sets `trucking`, the
+  flag that thread's loop checks (3.0-M1 set it first). When the thread is
+  scheduled first, it ends at once, and the server accepts tunnels but never
+  confirms a frame. Seen as xknx's "L_DATA_CON ... confirmation timed out" in
+  the management suite, and in 9 of 264 starts, eight at a time on a busy
+  machine. The adapter sets `-Djdk.virtualThreadScheduler.parallelism=1`:
+  with one carrier thread the dispatcher runs only after the flag is set
+  (0 of 264 starts, taken in turns with the others). Still so on master
+  (fc579f6); not reported upstream yet.
 - KNX Secure: Calimero tools send Data Secure group telegrams through a
   surrogate device (S-A_Sync, then A_FunctionPropertyExt_Command for group
   object diagnostics, object type 9, PID 66, with the surrogate's tool
   key); every sender of the group in the keyring must be a device with a
   tool key. go-knx acts as the surrogate.
-- KNX Secure: Calimero server 3.0-M1 ends a secure session when its tunnel
+- KNX Secure: Calimero server 3.0-M2 ends a secure session when its tunnel
   disconnects, and logs the client's following SESSION_STATUS close as
   "invalid session ID"; xknx and go-knx both send it, harmlessly.
 - KNX Secure: a client killed without disconnecting keeps a secure user's
@@ -146,21 +155,21 @@ fixed in the harness (2026-10-29 and 2026-10-30):
 - KNX Secure: Calimero server and go-knx both refuse plain connections to a
   secure server with E_CONNECTION_TYPE, and allow secure device
   management for the management user (1) only.
-- Remote device management: Calimero tools 3.0-M1 computes the Data
+- Remote device management: Calimero tools 3.0-M2 computes the Data
   Secure MAC of tool access over the source address it sends, 0.0.0
   unless given its own address (`-k`), while the tunnelling server
   replaces the source by the tunnel address, so a device refuses the
   frames; the adapter passes the tunnel address. Calimero tools reads the
   property description (A_PropertyDescription_Read) before a property
   access; xknx's management takes answers in transport connections only.
-- Remote device management: Calimero 3.0-M1 rebuilds the random of an
+- Remote device management: Calimero 3.0-M2 rebuilds the random of an
   S-A_Sync_Res with `BitSet.toByteArray()`, which drops trailing zero
   octets; a random ending in 0x00 (about 1 sync in 256) then fails with
   "MAC mismatch" and the tool access scenario fails once. Seen with Calimero
   tools against the go-knx server in a local full matrix; the captured
   frames are valid AES-CCM. Not a waiver (a waiver that passes fails the
-  run); a rerun passes. calimero-core#176, fixed on master, not released.
-- Calimero server 3.0-M1's emulated device answers the remote property
+  run); a rerun passes. calimero-core#176, fixed on master, not in 3.0-M2.
+- Calimero server 3.0-M2's emulated device answers the remote property
   services (its friendly name is writable) and reports a security object
   with security mode off; it has no tool key access, also with a keyring.
 - Calimero tools open a device management connection after a tunnel; the
@@ -179,23 +188,24 @@ fixed in the harness (2026-10-29 and 2026-10-30):
 
 Found while adding them (2026-11-06), each in a real run; reported as
 [knx-sim#1](https://github.com/cB-Sigma/knx-sim/issues/1) and
-[knx#1](https://github.com/cB-Sigma/knx/issues/1) (tracked in [#26](https://github.com/otfabric/knx-interop/issues/26), #27):
+[knx#1](https://github.com/cB-Sigma/knx/issues/1), and fixed in v0.2.1 of
+both, the pinned versions:
 
-- knx-sim v0.2.0 gives a tunnel the address 1.1.(240 + channel) and never
-  reuses a channel number, so from the fifth connection of a simulator's
-  life its tunnels get 1.1.245 and up: outside the four slots its extended
+- knx-sim v0.2.0 gave a tunnel the address 1.1.(240 + channel) and never
+  reused a channel number, so from the fifth connection of a simulator's
+  life its tunnels got 1.1.245 and up: outside the four slots its extended
   search announces (1.1.241 to 1.1.244) and the Data Secure senders it
   documents. cB-Sigma knx's Data Secure write from 1.1.245 was refused
   (`dataSecureRefused` 2); on a fresh simulator the same write and read
-  pass. Channel 15 would get 1.1.255, the gateway's own address. The sim
-  suite starts a fresh simulator for every scenario.
-- cB-Sigma knx v0.2.0's router counts its own ROUTING_BUSY, seen on the
-  multicast loopback, and then sometimes holds back its own next frame
+  pass. Channel 15 would have got 1.1.255, the gateway's own address. The
+  sim suite starts a fresh simulator for every scenario.
+- cB-Sigma knx v0.2.0's router counted its own ROUTING_BUSY, seen on the
+  multicast loopback, and then sometimes held back its own next frame
   for the wait time (one run of two). knx-sim's test reads therefore leave
   through a socket of their own.
 - knx-sim keeps a tunnel's group writes to itself (other tunnels do not
   see them) and has a fixed friendly name, so it is no contract server.
-- Calimero tools 3.0-M1's monitor starts listening about 3 s after it
+- Calimero tools 3.0-M2's monitor starts listening about 3 s after it
   reports the connection (it first tries a device management connection,
   which knx-sim refuses); the sim suite waits 4 s.
 
